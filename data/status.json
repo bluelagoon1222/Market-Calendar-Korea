@@ -1,6 +1,6 @@
 {
  "version": "v6",
- "started_at": "2026-11-30T21:41:07",
+ "started_at": "2026-12-01T11:11:59",
  "steps": {
   "universe.csv": {
    "source": "main",
@@ -27,7 +27,7 @@
    "cutoff_usd_bn": 117.0
   },
   "us_earnings.nasdaq": {
-   "raw_rows": 528,
+   "raw_rows": 512,
    "matched": 21,
    "dropped_outside_focus": 48,
    "events": 21
@@ -44,31 +44,34 @@
   "kr_universe.total": {
    "tickers": 220
   },
+  "corp_codes": {
+   "listed": 3945
+  },
   "corp.filings": {
-   "count": 1518
+   "count": 1530
   },
   "corp.targets": {
-   "count": 47,
-   "skipped_outside_universe": 611,
+   "count": 49,
+   "skipped_outside_universe": 610,
    "universe": 220
   },
   "corp.events": {
-   "count": 29,
-   "from_targets": 47
+   "count": 26,
+   "from_targets": 49
   },
   "kr_earnings.notice_filings": {
-   "count": 3
+   "count": 0
   },
   "kr_earnings.confirmed": {
    "count": 0
   },
   "kr_earnings.estimated": {
-   "count": 142,
-   "newly_fetched": 1,
+   "count": 143,
+   "newly_fetched": 220,
    "companies_with_history": 255
   },
   "kr_quotes": {
-   "tickers": 142
+   "tickers": 143
   }
  },
  "errors": [
@@ -116,12 +119,12 @@
    "신한지주"
   ]
  },
- "finished_at": "2026-11-30T21:48:39",
- "elapsed_sec": 451,
+ "finished_at": "2026-12-01T11:29:19",
+ "elapsed_sec": 1039,
  "counts": {
-  "earnings": 163,
+  "earnings": 164,
   "us": 21,
-  "kr": 142,
-  "corp": 29
+  "kr": 143,
+  "corp": 26
  }
 }
