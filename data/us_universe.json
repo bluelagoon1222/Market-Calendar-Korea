@@ -1597,43 +1597,7 @@
  "TRI": [
   "NDX"
  ],
- "FER": [
-  "NDX"
- ],
- "ASML": [
-  "NDX"
- ],
- "NBIS": [
-  "NDX"
- ],
- "ARM": [
-  "NDX"
- ],
- "RKLB": [
-  "NDX"
- ],
- "CRWV": [
-  "NDX"
- ],
- "SMH": [
-  "NDX"
- ],
- "PDD": [
-  "NDX"
- ],
- "DIA": [
-  "NDX"
- ],
- "ALNY": [
-  "NDX"
- ],
- "ALAB": [
-  "NDX"
- ],
- "SPY": [
-  "NDX"
- ],
- "SHOP": [
+ "QQQ": [
   "NDX"
  ],
  "MSTR": [
@@ -1642,13 +1606,49 @@
  "CCEP": [
   "NDX"
  ],
- "QQQ": [
+ "PDD": [
+  "NDX"
+ ],
+ "ALAB": [
+  "NDX"
+ ],
+ "DIA": [
   "NDX"
  ],
  "SPCX": [
   "NDX"
  ],
  "MELI": [
+  "NDX"
+ ],
+ "CRWV": [
+  "NDX"
+ ],
+ "SMH": [
+  "NDX"
+ ],
+ "SHOP": [
+  "NDX"
+ ],
+ "ASML": [
+  "NDX"
+ ],
+ "RKLB": [
+  "NDX"
+ ],
+ "ALNY": [
+  "NDX"
+ ],
+ "ARM": [
+  "NDX"
+ ],
+ "NBIS": [
+  "NDX"
+ ],
+ "FER": [
+  "NDX"
+ ],
+ "SPY": [
   "NDX"
  ]
 }

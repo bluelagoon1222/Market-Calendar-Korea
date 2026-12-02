@@ -1,6 +1,6 @@
 {
  "version": "v6",
- "started_at": "2026-12-02T06:10:46",
+ "started_at": "2026-12-02T17:50:03",
  "steps": {
   "universe.csv": {
    "source": "main",
@@ -17,23 +17,23 @@
    "tickers": 522
   },
   "us_marketcaps": {
-   "tickers": 5836
+   "tickers": 5803
   },
   "us_focus": {
    "top_pct": 0.2,
    "top_n": 104,
    "always": 40,
    "total": 119,
-   "cutoff_usd_bn": 120.4
+   "cutoff_usd_bn": 120.7
   },
   "us_earnings.nasdaq": {
-   "raw_rows": 532,
-   "matched": 19,
-   "dropped_outside_focus": 52,
-   "events": 19
+   "raw_rows": 610,
+   "matched": 28,
+   "dropped_outside_focus": 64,
+   "events": 28
   },
   "us_quotes": {
-   "tickers": 19
+   "tickers": 28
   },
   "kr_universe.api.코스피 시총상위": {
    "tickers": 150
@@ -44,15 +44,12 @@
   "kr_universe.total": {
    "tickers": 220
   },
-  "corp_codes": {
-   "listed": 3945
-  },
   "corp.filings": {
-   "count": 1508
+   "count": 1522
   },
   "corp.targets": {
    "count": 49,
-   "skipped_outside_universe": 601,
+   "skipped_outside_universe": 605,
    "universe": 220
   },
   "corp.events": {
@@ -67,11 +64,11 @@
   },
   "kr_earnings.estimated": {
    "count": 143,
-   "newly_fetched": 220,
+   "newly_fetched": 0,
    "companies_with_history": 255
   },
   "kr_quotes": {
-   "tickers": 52
+   "tickers": 143
   }
  },
  "errors": [
@@ -96,8 +93,8 @@
    "AAPL",
    "NVDA",
    "GOOGL",
-   "MSFT",
    "GOOG",
+   "MSFT",
    "AMZN",
    "SPCX",
    "TSLA",
@@ -119,11 +116,11 @@
    "신한지주"
   ]
  },
- "finished_at": "2026-12-02T06:46:47",
- "elapsed_sec": 2160,
+ "finished_at": "2026-12-02T17:58:54",
+ "elapsed_sec": 530,
  "counts": {
-  "earnings": 162,
-  "us": 19,
+  "earnings": 171,
+  "us": 28,
   "kr": 143,
   "corp": 25
  }
