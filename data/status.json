@@ -1,6 +1,6 @@
 {
  "version": "v6",
- "started_at": "2026-12-01T11:11:59",
+ "started_at": "2026-12-02T06:10:46",
  "steps": {
   "universe.csv": {
    "source": "main",
@@ -17,23 +17,23 @@
    "tickers": 522
   },
   "us_marketcaps": {
-   "tickers": 5838
+   "tickers": 5836
   },
   "us_focus": {
    "top_pct": 0.2,
    "top_n": 104,
    "always": 40,
-   "total": 120,
-   "cutoff_usd_bn": 117.0
+   "total": 119,
+   "cutoff_usd_bn": 120.4
   },
   "us_earnings.nasdaq": {
-   "raw_rows": 512,
-   "matched": 21,
-   "dropped_outside_focus": 48,
-   "events": 21
+   "raw_rows": 532,
+   "matched": 19,
+   "dropped_outside_focus": 52,
+   "events": 19
   },
   "us_quotes": {
-   "tickers": 21
+   "tickers": 19
   },
   "kr_universe.api.코스피 시총상위": {
    "tickers": 150
@@ -48,15 +48,15 @@
    "listed": 3945
   },
   "corp.filings": {
-   "count": 1530
+   "count": 1508
   },
   "corp.targets": {
    "count": 49,
-   "skipped_outside_universe": 610,
+   "skipped_outside_universe": 601,
    "universe": 220
   },
   "corp.events": {
-   "count": 26,
+   "count": 25,
    "from_targets": 49
   },
   "kr_earnings.notice_filings": {
@@ -71,7 +71,7 @@
    "companies_with_history": 255
   },
   "kr_quotes": {
-   "tickers": 143
+   "tickers": 52
   }
  },
  "errors": [
@@ -94,14 +94,14 @@
   ],
   "us_focus_top": [
    "AAPL",
-   "MSFT",
    "NVDA",
    "GOOGL",
+   "MSFT",
    "GOOG",
    "AMZN",
    "SPCX",
-   "META",
    "TSLA",
+   "META",
    "AVGO"
   ],
   "kr_universe": [
@@ -111,20 +111,20 @@
    "LG에너지솔루션",
    "삼성전기",
    "삼성바이오로직스",
-   "현대차",
    "삼성생명",
+   "현대차",
    "KB금융",
    "셀트리온",
    "삼성물산",
    "신한지주"
   ]
  },
- "finished_at": "2026-12-01T11:29:19",
- "elapsed_sec": 1039,
+ "finished_at": "2026-12-02T06:46:47",
+ "elapsed_sec": 2160,
  "counts": {
-  "earnings": 164,
-  "us": 21,
+  "earnings": 162,
+  "us": 19,
   "kr": 143,
-  "corp": 26
+  "corp": 25
  }
 }
