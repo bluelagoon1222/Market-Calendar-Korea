@@ -1,6 +1,6 @@
 {
  "version": "v6",
- "started_at": "2026-12-03T21:48:34",
+ "started_at": "2026-12-04T11:16:01",
  "steps": {
   "universe.csv": {
    "source": "main",
@@ -17,19 +17,19 @@
    "tickers": 522
   },
   "us_marketcaps": {
-   "tickers": 5799
+   "tickers": 5800
   },
   "us_focus": {
    "top_pct": 0.2,
    "top_n": 104,
    "always": 40,
    "total": 119,
-   "cutoff_usd_bn": 121.0
+   "cutoff_usd_bn": 121.4
   },
   "us_earnings.nasdaq": {
-   "raw_rows": 696,
+   "raw_rows": 647,
    "matched": 40,
-   "dropped_outside_focus": 81,
+   "dropped_outside_focus": 75,
    "events": 40
   },
   "us_quotes": {
@@ -44,17 +44,20 @@
   "kr_universe.total": {
    "tickers": 220
   },
+  "corp_codes": {
+   "listed": 3945
+  },
   "corp.filings": {
-   "count": 1560
+   "count": 1590
   },
   "corp.targets": {
-   "count": 49,
-   "skipped_outside_universe": 625,
+   "count": 50,
+   "skipped_outside_universe": 638,
    "universe": 220
   },
   "corp.events": {
    "count": 24,
-   "from_targets": 49
+   "from_targets": 50
   },
   "kr_earnings.notice_filings": {
    "count": 0
@@ -63,12 +66,12 @@
    "count": 0
   },
   "kr_earnings.estimated": {
-   "count": 146,
-   "newly_fetched": 0,
+   "count": 145,
+   "newly_fetched": 220,
    "companies_with_history": 255
   },
   "kr_quotes": {
-   "tickers": 146
+   "tickers": 2
   }
  },
  "errors": [
@@ -98,8 +101,8 @@
    "AMZN",
    "SPCX",
    "TSLA",
-   "META",
-   "AVGO"
+   "AVGO",
+   "META"
   ],
   "kr_universe": [
    "삼성전자",
@@ -116,12 +119,12 @@
    "SK"
   ]
  },
- "finished_at": "2026-12-03T21:57:08",
- "elapsed_sec": 513,
+ "finished_at": "2026-12-04T11:52:01",
+ "elapsed_sec": 2160,
  "counts": {
-  "earnings": 186,
+  "earnings": 185,
   "us": 40,
-  "kr": 146,
+  "kr": 145,
   "corp": 24
  }
 }
