@@ -1,6 +1,6 @@
 {
  "version": "v6",
- "started_at": "2026-12-04T17:27:50",
+ "started_at": "2026-12-07T02:08:04",
  "steps": {
   "universe.csv": {
    "source": "main",
@@ -23,11 +23,11 @@
    "top_pct": 0.2,
    "top_n": 104,
    "always": 40,
-   "total": 119,
-   "cutoff_usd_bn": 121.4
+   "total": 120,
+   "cutoff_usd_bn": 120.4
   },
   "us_earnings.nasdaq": {
-   "raw_rows": 728,
+   "raw_rows": 719,
    "matched": 45,
    "dropped_outside_focus": 84,
    "events": 45
@@ -44,17 +44,20 @@
   "kr_universe.total": {
    "tickers": 220
   },
+  "corp_codes": {
+   "listed": 3945
+  },
   "corp.filings": {
-   "count": 1590
+   "count": 1514
   },
   "corp.targets": {
-   "count": 50,
-   "skipped_outside_universe": 638,
+   "count": 49,
+   "skipped_outside_universe": 604,
    "universe": 220
   },
   "corp.events": {
-   "count": 24,
-   "from_targets": 50
+   "count": 25,
+   "from_targets": 49
   },
   "kr_earnings.notice_filings": {
    "count": 0
@@ -63,17 +66,15 @@
    "count": 0
   },
   "kr_earnings.estimated": {
-   "count": 145,
-   "newly_fetched": 0,
+   "count": 146,
+   "newly_fetched": 220,
    "companies_with_history": 255
   },
   "kr_quotes": {
-   "tickers": 145
+   "tickers": 146
   }
  },
- "errors": [
-  "universe.ndx.wikitext: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
- ],
+ "errors": [],
  "samples": {
   "us_universe": [
    "A",
@@ -91,15 +92,15 @@
   ],
   "us_focus_top": [
    "AAPL",
-   "NVDA",
    "GOOGL",
    "GOOG",
    "MSFT",
+   "NVDA",
    "AMZN",
    "SPCX",
    "TSLA",
-   "AVGO",
-   "META"
+   "META",
+   "AVGO"
   ],
   "kr_universe": [
    "삼성전자",
@@ -116,12 +117,12 @@
    "SK"
   ]
  },
- "finished_at": "2026-12-04T17:37:41",
- "elapsed_sec": 590,
+ "finished_at": "2026-12-07T02:41:05",
+ "elapsed_sec": 1981,
  "counts": {
-  "earnings": 190,
+  "earnings": 191,
   "us": 45,
-  "kr": 145,
-  "corp": 24
+  "kr": 146,
+  "corp": 25
  }
 }
