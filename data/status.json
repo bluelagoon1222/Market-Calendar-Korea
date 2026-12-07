@@ -1,6 +1,6 @@
 {
  "version": "v6",
- "started_at": "2026-12-07T02:08:04",
+ "started_at": "2026-12-07T03:47:28",
  "steps": {
   "universe.csv": {
    "source": "main",
@@ -44,9 +44,6 @@
   "kr_universe.total": {
    "tickers": 220
   },
-  "corp_codes": {
-   "listed": 3945
-  },
   "corp.filings": {
    "count": 1514
   },
@@ -67,7 +64,7 @@
   },
   "kr_earnings.estimated": {
    "count": 146,
-   "newly_fetched": 220,
+   "newly_fetched": 3,
    "companies_with_history": 255
   },
   "kr_quotes": {
@@ -117,8 +114,8 @@
    "SK"
   ]
  },
- "finished_at": "2026-12-07T02:41:05",
- "elapsed_sec": 1981,
+ "finished_at": "2026-12-07T03:58:19",
+ "elapsed_sec": 651,
  "counts": {
   "earnings": 191,
   "us": 45,
