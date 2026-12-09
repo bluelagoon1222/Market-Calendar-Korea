@@ -1,6 +1,6 @@
 {
  "version": "v6",
- "started_at": "2026-12-09T07:08:13",
+ "started_at": "2026-12-09T23:42:55",
  "steps": {
   "universe.csv": {
    "source": "main",
@@ -27,13 +27,13 @@
    "cutoff_usd_bn": 117.8
   },
   "us_earnings.nasdaq": {
-   "raw_rows": 766,
-   "matched": 52,
-   "dropped_outside_focus": 96,
-   "events": 52
+   "raw_rows": 885,
+   "matched": 60,
+   "dropped_outside_focus": 122,
+   "events": 60
   },
   "us_quotes": {
-   "tickers": 52
+   "tickers": 60
   },
   "kr_universe.api.코스피 시총상위": {
    "tickers": 150
@@ -44,15 +44,12 @@
   "kr_universe.total": {
    "tickers": 220
   },
-  "corp_codes": {
-   "listed": 3945
-  },
   "corp.filings": {
-   "count": 1575
+   "count": 1589
   },
   "corp.targets": {
    "count": 48,
-   "skipped_outside_universe": 635,
+   "skipped_outside_universe": 640,
    "universe": 220
   },
   "corp.events": {
@@ -67,14 +64,16 @@
   },
   "kr_earnings.estimated": {
    "count": 147,
-   "newly_fetched": 220,
+   "newly_fetched": 0,
    "companies_with_history": 255
   },
   "kr_quotes": {
    "tickers": 147
   }
  },
- "errors": [],
+ "errors": [
+  "universe.ndx.wikitext: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
+ ],
  "samples": {
   "us_universe": [
    "A",
@@ -109,19 +108,19 @@
    "LG에너지솔루션",
    "삼성전기",
    "삼성바이오로직스",
-   "현대차",
    "삼성생명",
+   "현대차",
    "KB금융",
    "셀트리온",
    "삼성물산",
    "신한지주"
   ]
  },
- "finished_at": "2026-12-09T07:30:29",
- "elapsed_sec": 1335,
+ "finished_at": "2026-12-09T23:53:59",
+ "elapsed_sec": 664,
  "counts": {
-  "earnings": 199,
-  "us": 52,
+  "earnings": 207,
+  "us": 60,
   "kr": 147,
   "corp": 25
  }
