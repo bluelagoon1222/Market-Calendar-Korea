@@ -1,6 +1,6 @@
 {
  "version": "v6",
- "started_at": "2026-12-09T23:42:55",
+ "started_at": "2026-12-10T10:48:13",
  "steps": {
   "universe.csv": {
    "source": "main",
@@ -17,23 +17,23 @@
    "tickers": 522
   },
   "us_marketcaps": {
-   "tickers": 5794
+   "tickers": 5795
   },
   "us_focus": {
    "top_pct": 0.2,
    "top_n": 104,
    "always": 40,
    "total": 120,
-   "cutoff_usd_bn": 117.8
+   "cutoff_usd_bn": 121.0
   },
   "us_earnings.nasdaq": {
-   "raw_rows": 885,
-   "matched": 60,
-   "dropped_outside_focus": 122,
-   "events": 60
+   "raw_rows": 847,
+   "matched": 59,
+   "dropped_outside_focus": 121,
+   "events": 59
   },
   "us_quotes": {
-   "tickers": 60
+   "tickers": 59
   },
   "kr_universe.api.코스피 시총상위": {
    "tickers": 150
@@ -44,17 +44,20 @@
   "kr_universe.total": {
    "tickers": 220
   },
+  "corp_codes": {
+   "listed": 3945
+  },
   "corp.filings": {
-   "count": 1589
+   "count": 1636
   },
   "corp.targets": {
-   "count": 48,
-   "skipped_outside_universe": 640,
+   "count": 49,
+   "skipped_outside_universe": 665,
    "universe": 220
   },
   "corp.events": {
-   "count": 25,
-   "from_targets": 48
+   "count": 27,
+   "from_targets": 49
   },
   "kr_earnings.notice_filings": {
    "count": 0
@@ -62,18 +65,19 @@
   "kr_earnings.confirmed": {
    "count": 0
   },
+  "kr_earnings.partial": {
+   "fetched": 209
+  },
   "kr_earnings.estimated": {
-   "count": 147,
-   "newly_fetched": 0,
+   "count": 143,
+   "newly_fetched": 209,
    "companies_with_history": 255
   },
   "kr_quotes": {
-   "tickers": 147
+   "tickers": 0
   }
  },
- "errors": [
-  "universe.ndx.wikitext: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
- ],
+ "errors": [],
  "samples": {
   "us_universe": [
    "A",
@@ -91,9 +95,9 @@
   ],
   "us_focus_top": [
    "AAPL",
-   "MSFT",
    "GOOGL",
    "GOOG",
+   "MSFT",
    "NVDA",
    "AMZN",
    "SPCX",
@@ -108,20 +112,20 @@
    "LG에너지솔루션",
    "삼성전기",
    "삼성바이오로직스",
-   "삼성생명",
    "현대차",
+   "삼성생명",
    "KB금융",
    "셀트리온",
    "삼성물산",
-   "신한지주"
+   "SK"
   ]
  },
- "finished_at": "2026-12-09T23:53:59",
- "elapsed_sec": 664,
+ "finished_at": "2026-12-10T11:24:16",
+ "elapsed_sec": 2162,
  "counts": {
-  "earnings": 207,
-  "us": 60,
-  "kr": 147,
-  "corp": 25
+  "earnings": 202,
+  "us": 59,
+  "kr": 143,
+  "corp": 27
  }
 }
