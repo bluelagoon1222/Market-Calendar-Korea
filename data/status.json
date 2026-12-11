@@ -1,6 +1,6 @@
 {
  "version": "v6",
- "started_at": "2026-12-10T10:48:13",
+ "started_at": "2026-12-11T02:02:03",
  "steps": {
   "universe.csv": {
    "source": "main",
@@ -17,23 +17,23 @@
    "tickers": 522
   },
   "us_marketcaps": {
-   "tickers": 5795
+   "tickers": 5793
   },
   "us_focus": {
    "top_pct": 0.2,
    "top_n": 104,
    "always": 40,
    "total": 120,
-   "cutoff_usd_bn": 121.0
+   "cutoff_usd_bn": 115.8
   },
   "us_earnings.nasdaq": {
-   "raw_rows": 847,
-   "matched": 59,
-   "dropped_outside_focus": 121,
-   "events": 59
+   "raw_rows": 992,
+   "matched": 66,
+   "dropped_outside_focus": 154,
+   "events": 66
   },
   "us_quotes": {
-   "tickers": 59
+   "tickers": 66
   },
   "kr_universe.api.코스피 시총상위": {
    "tickers": 150
@@ -48,16 +48,16 @@
    "listed": 3945
   },
   "corp.filings": {
-   "count": 1636
+   "count": 1641
   },
   "corp.targets": {
-   "count": 49,
-   "skipped_outside_universe": 665,
+   "count": 50,
+   "skipped_outside_universe": 668,
    "universe": 220
   },
   "corp.events": {
    "count": 27,
-   "from_targets": 49
+   "from_targets": 50
   },
   "kr_earnings.notice_filings": {
    "count": 0
@@ -66,18 +66,20 @@
    "count": 0
   },
   "kr_earnings.partial": {
-   "fetched": 209
+   "fetched": 171
   },
   "kr_earnings.estimated": {
-   "count": 143,
-   "newly_fetched": 209,
+   "count": 125,
+   "newly_fetched": 171,
    "companies_with_history": 255
   },
   "kr_quotes": {
    "tickers": 0
   }
  },
- "errors": [],
+ "errors": [
+  "universe.ndx.wikitext: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
+ ],
  "samples": {
   "us_universe": [
    "A",
@@ -110,8 +112,8 @@
    "SK하이닉스",
    "SK스퀘어",
    "LG에너지솔루션",
-   "삼성전기",
    "삼성바이오로직스",
+   "삼성전기",
    "현대차",
    "삼성생명",
    "KB금융",
@@ -120,12 +122,12 @@
    "SK"
   ]
  },
- "finished_at": "2026-12-10T11:24:16",
+ "finished_at": "2026-12-11T02:38:06",
  "elapsed_sec": 2162,
  "counts": {
-  "earnings": 202,
-  "us": 59,
-  "kr": 143,
+  "earnings": 191,
+  "us": 66,
+  "kr": 125,
   "corp": 27
  }
 }
