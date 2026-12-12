@@ -1,6 +1,6 @@
 {
  "version": "v6",
- "started_at": "2026-12-11T11:46:50",
+ "started_at": "2026-12-12T01:56:10",
  "steps": {
   "universe.csv": {
    "source": "main",
@@ -27,13 +27,13 @@
    "cutoff_usd_bn": 115.8
   },
   "us_earnings.nasdaq": {
-   "raw_rows": 993,
-   "matched": 67,
-   "dropped_outside_focus": 154,
-   "events": 67
+   "raw_rows": 1302,
+   "matched": 83,
+   "dropped_outside_focus": 211,
+   "events": 83
   },
   "us_quotes": {
-   "tickers": 66
+   "tickers": 83
   },
   "kr_universe.api.코스피 시총상위": {
    "tickers": 150
@@ -44,17 +44,20 @@
   "kr_universe.total": {
    "tickers": 220
   },
+  "corp_codes": {
+   "listed": 3945
+  },
   "corp.filings": {
-   "count": 1691
+   "count": 1649
   },
   "corp.targets": {
-   "count": 49,
-   "skipped_outside_universe": 684,
+   "count": 48,
+   "skipped_outside_universe": 672,
    "universe": 220
   },
   "corp.events": {
-   "count": 28,
-   "from_targets": 49
+   "count": 27,
+   "from_targets": 48
   },
   "kr_earnings.notice_filings": {
    "count": 0
@@ -62,13 +65,16 @@
   "kr_earnings.confirmed": {
    "count": 0
   },
+  "kr_earnings.partial": {
+   "fetched": 81
+  },
   "kr_earnings.estimated": {
-   "count": 146,
-   "newly_fetched": 50,
+   "count": 67,
+   "newly_fetched": 81,
    "companies_with_history": 255
   },
   "kr_quotes": {
-   "tickers": 146
+   "tickers": 0
   }
  },
  "errors": [
@@ -116,12 +122,12 @@
    "SK"
   ]
  },
- "finished_at": "2026-12-11T12:08:36",
- "elapsed_sec": 1306,
+ "finished_at": "2026-12-12T02:32:11",
+ "elapsed_sec": 2161,
  "counts": {
-  "earnings": 213,
-  "us": 67,
-  "kr": 146,
-  "corp": 28
+  "earnings": 150,
+  "us": 83,
+  "kr": 67,
+  "corp": 27
  }
 }
