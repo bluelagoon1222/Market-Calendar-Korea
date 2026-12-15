@@ -1,6 +1,6 @@
 {
  "version": "v6",
- "started_at": "2026-12-15T05:42:52",
+ "started_at": "2026-12-15T16:13:54",
  "steps": {
   "universe.csv": {
    "source": "main",
@@ -17,7 +17,7 @@
    "tickers": 522
   },
   "us_marketcaps": {
-   "tickers": 5790
+   "tickers": 5788
   },
   "us_focus": {
    "top_pct": 0.2,
@@ -27,13 +27,13 @@
    "cutoff_usd_bn": 117.7
   },
   "us_earnings.nasdaq": {
-   "raw_rows": 1331,
+   "raw_rows": 1412,
    "matched": 82,
-   "dropped_outside_focus": 216,
+   "dropped_outside_focus": 225,
    "events": 82
   },
   "us_quotes": {
-   "tickers": 82
+   "tickers": 78
   },
   "kr_universe.api.코스피 시총상위": {
    "tickers": 150
@@ -44,20 +44,17 @@
   "kr_universe.total": {
    "tickers": 220
   },
-  "corp_codes": {
-   "listed": 3946
-  },
   "corp.filings": {
-   "count": 1570
+   "count": 1608
   },
   "corp.targets": {
-   "count": 47,
-   "skipped_outside_universe": 642,
+   "count": 49,
+   "skipped_outside_universe": 656,
    "universe": 220
   },
   "corp.events": {
-   "count": 27,
-   "from_targets": 47
+   "count": 31,
+   "from_targets": 49
   },
   "kr_earnings.notice_filings": {
    "count": 0
@@ -67,7 +64,7 @@
   },
   "kr_earnings.estimated": {
    "count": 146,
-   "newly_fetched": 220,
+   "newly_fetched": 1,
    "companies_with_history": 256
   },
   "kr_quotes": {
@@ -75,7 +72,21 @@
   }
  },
  "errors": [
-  "universe.ndx.wikitext: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
+  "universe.ndx.wikitext: JSONDecodeError Expecting value: line 1 column 1 (char 0)",
+  "us_quotes.summary.ABBV: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=15)",
+  "us_quotes.summary.ADP: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=15)",
+  "us_quotes.info.AXP: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=15)",
+  "us_quotes.summary.AXP: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=15)",
+  "us_quotes.info.DIS: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=15)",
+  "us_quotes.summary.FTNT: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=15)",
+  "us_quotes.summary.GE: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=15)",
+  "us_quotes.summary.JPM: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=15)",
+  "us_quotes.summary.KLAC: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=15)",
+  "us_quotes.summary.LIN: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=15)",
+  "us_quotes.summary.MO: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=15)",
+  "us_quotes.summary.PFE: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=15)",
+  "us_quotes.summary.PLD: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=15)",
+  "us_quotes.summary.PM: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=15)"
  ],
  "samples": {
   "us_universe": [
@@ -119,12 +130,12 @@
    "SK"
   ]
  },
- "finished_at": "2026-12-15T06:05:11",
- "elapsed_sec": 1338,
+ "finished_at": "2026-12-15T16:32:01",
+ "elapsed_sec": 1086,
  "counts": {
   "earnings": 228,
   "us": 82,
   "kr": 146,
-  "corp": 27
+  "corp": 31
  }
 }
