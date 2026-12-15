@@ -1,6 +1,6 @@
 {
  "version": "v6",
- "started_at": "2026-12-14T10:13:25",
+ "started_at": "2026-12-15T05:42:52",
  "steps": {
   "universe.csv": {
    "source": "main",
@@ -17,23 +17,23 @@
    "tickers": 522
   },
   "us_marketcaps": {
-   "tickers": 5789
+   "tickers": 5790
   },
   "us_focus": {
    "top_pct": 0.2,
    "top_n": 104,
    "always": 40,
-   "total": 120,
-   "cutoff_usd_bn": 117.0
+   "total": 119,
+   "cutoff_usd_bn": 117.7
   },
   "us_earnings.nasdaq": {
-   "raw_rows": 1302,
-   "matched": 83,
-   "dropped_outside_focus": 211,
-   "events": 83
+   "raw_rows": 1331,
+   "matched": 82,
+   "dropped_outside_focus": 216,
+   "events": 82
   },
   "us_quotes": {
-   "tickers": 83
+   "tickers": 82
   },
   "kr_universe.api.코스피 시총상위": {
    "tickers": 150
@@ -45,19 +45,19 @@
    "tickers": 220
   },
   "corp_codes": {
-   "listed": 3945
+   "listed": 3946
   },
   "corp.filings": {
-   "count": 1609
+   "count": 1570
   },
   "corp.targets": {
-   "count": 45,
-   "skipped_outside_universe": 654,
+   "count": 47,
+   "skipped_outside_universe": 642,
    "universe": 220
   },
   "corp.events": {
-   "count": 26,
-   "from_targets": 45
+   "count": 27,
+   "from_targets": 47
   },
   "kr_earnings.notice_filings": {
    "count": 0
@@ -66,15 +66,17 @@
    "count": 0
   },
   "kr_earnings.estimated": {
-   "count": 147,
+   "count": 146,
    "newly_fetched": 220,
-   "companies_with_history": 255
+   "companies_with_history": 256
   },
   "kr_quotes": {
-   "tickers": 147
+   "tickers": 146
   }
  },
- "errors": [],
+ "errors": [
+  "universe.ndx.wikitext: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
+ ],
  "samples": {
   "us_universe": [
    "A",
@@ -93,8 +95,8 @@
   "us_focus_top": [
    "AAPL",
    "GOOGL",
-   "MSFT",
    "GOOG",
+   "MSFT",
    "NVDA",
    "AMZN",
    "SPCX",
@@ -117,12 +119,12 @@
    "SK"
   ]
  },
- "finished_at": "2026-12-14T10:44:19",
- "elapsed_sec": 1853,
+ "finished_at": "2026-12-15T06:05:11",
+ "elapsed_sec": 1338,
  "counts": {
-  "earnings": 230,
-  "us": 83,
-  "kr": 147,
-  "corp": 26
+  "earnings": 228,
+  "us": 82,
+  "kr": 146,
+  "corp": 27
  }
 }
