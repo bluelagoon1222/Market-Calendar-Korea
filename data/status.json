@@ -1,6 +1,6 @@
 {
  "version": "v6",
- "started_at": "2026-12-16T09:57:17",
+ "started_at": "2026-12-16T19:09:36",
  "steps": {
   "universe.csv": {
    "source": "main",
@@ -27,13 +27,13 @@
    "cutoff_usd_bn": 115.6
   },
   "us_earnings.nasdaq": {
-   "raw_rows": 1393,
-   "matched": 81,
-   "dropped_outside_focus": 225,
-   "events": 81
+   "raw_rows": 1511,
+   "matched": 87,
+   "dropped_outside_focus": 245,
+   "events": 87
   },
   "us_quotes": {
-   "tickers": 81
+   "tickers": 87
   },
   "kr_universe.api.코스피 시총상위": {
    "tickers": 150
@@ -64,7 +64,7 @@
   },
   "kr_earnings.estimated": {
    "count": 144,
-   "newly_fetched": 38,
+   "newly_fetched": 0,
    "companies_with_history": 256
   },
   "kr_quotes": {
@@ -72,7 +72,7 @@
   }
  },
  "errors": [
-  "us_quotes.info.GM: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=15)"
+  "universe.ndx.wikitext: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
  ],
  "samples": {
   "us_universe": [
@@ -116,11 +116,11 @@
    "SK"
   ]
  },
- "finished_at": "2026-12-16T10:12:56",
- "elapsed_sec": 938,
+ "finished_at": "2026-12-16T19:21:48",
+ "elapsed_sec": 732,
  "counts": {
-  "earnings": 225,
-  "us": 81,
+  "earnings": 231,
+  "us": 87,
   "kr": 144,
   "corp": 29
  }
