@@ -1,6 +1,6 @@
 {
  "version": "v6",
- "started_at": "2026-12-18T01:45:50",
+ "started_at": "2026-12-18T15:23:35",
  "steps": {
   "universe.csv": {
    "source": "main",
@@ -40,20 +40,17 @@
   "kr_universe.total": {
    "tickers": 220
   },
-  "corp_codes": {
-   "listed": 3946
-  },
   "corp.filings": {
-   "count": 1645
+   "count": 1686
   },
   "corp.targets": {
-   "count": 52,
-   "skipped_outside_universe": 677,
+   "count": 51,
+   "skipped_outside_universe": 692,
    "universe": 220
   },
   "corp.events": {
    "count": 32,
-   "from_targets": 52
+   "from_targets": 51
   },
   "kr_earnings.notice_filings": {
    "count": 0
@@ -61,16 +58,13 @@
   "kr_earnings.confirmed": {
    "count": 0
   },
-  "kr_earnings.partial": {
-   "fetched": 34
-  },
   "kr_earnings.estimated": {
-   "count": 29,
-   "newly_fetched": 34,
+   "count": 144,
+   "newly_fetched": 186,
    "companies_with_history": 256
   },
   "kr_quotes": {
-   "tickers": 0
+   "tickers": 144
   }
  },
  "errors": [
@@ -178,12 +172,12 @@
    "SK"
   ]
  },
- "finished_at": "2026-12-18T02:21:56",
- "elapsed_sec": 2166,
+ "finished_at": "2026-12-18T15:58:23",
+ "elapsed_sec": 2087,
  "counts": {
-  "earnings": 29,
+  "earnings": 144,
   "us": 0,
-  "kr": 29,
+  "kr": 144,
   "corp": 32
  }
 }
