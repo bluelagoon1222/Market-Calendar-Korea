@@ -1,6 +1,6 @@
 {
  "version": "v6",
- "started_at": "2026-12-17T15:24:42",
+ "started_at": "2026-12-18T01:45:50",
  "steps": {
   "universe.csv": {
    "source": "main",
@@ -40,16 +40,19 @@
   "kr_universe.total": {
    "tickers": 220
   },
+  "corp_codes": {
+   "listed": 3946
+  },
   "corp.filings": {
-   "count": 1640
+   "count": 1645
   },
   "corp.targets": {
    "count": 52,
-   "skipped_outside_universe": 676,
+   "skipped_outside_universe": 677,
    "universe": 220
   },
   "corp.events": {
-   "count": 31,
+   "count": 32,
    "from_targets": 52
   },
   "kr_earnings.notice_filings": {
@@ -59,11 +62,11 @@
    "count": 0
   },
   "kr_earnings.partial": {
-   "fetched": 17
+   "fetched": 34
   },
   "kr_earnings.estimated": {
-   "count": 14,
-   "newly_fetched": 17,
+   "count": 29,
+   "newly_fetched": 34,
    "companies_with_history": 256
   },
   "kr_quotes": {
@@ -73,7 +76,6 @@
  "errors": [
   "universe.ndx.wikitext: JSONDecodeError Expecting value: line 1 column 1 (char 0)",
   "us_marketcaps: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=40)",
-  "nasdaq.2026-12-17: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)",
   "nasdaq.2026-12-18: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)",
   "nasdaq.2026-12-21: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)",
   "nasdaq.2026-12-22: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)",
@@ -170,18 +172,18 @@
    "삼성바이오로직스",
    "현대차",
    "삼성생명",
-   "셀트리온",
    "KB금융",
+   "셀트리온",
    "삼성물산",
    "SK"
   ]
  },
- "finished_at": "2026-12-17T16:00:57",
- "elapsed_sec": 2175,
+ "finished_at": "2026-12-18T02:21:56",
+ "elapsed_sec": 2166,
  "counts": {
-  "earnings": 14,
+  "earnings": 29,
   "us": 0,
-  "kr": 14,
-  "corp": 31
+  "kr": 29,
+  "corp": 32
  }
 }
