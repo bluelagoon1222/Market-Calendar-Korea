@@ -1,7 +1,46 @@
 {
- "generated_at": "2026-12-21T02:08:59",
- "count": 24,
+ "generated_at": "2026-12-21T18:51:05",
+ "count": 75,
  "events": [
+  {
+   "id": "kr-earn-est-009540-2026-12-30",
+   "date": "2026-12-30",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "HD한국조선해양 실적발표 예상",
+   "ticker": "009540",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=009540"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=009540"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=009540"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=HD%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91"
+    }
+   ]
+  },
   {
    "id": "kr-earn-est-005380-2027-01-04",
    "date": "2027-01-04",
@@ -159,6 +198,45 @@
    ]
   },
   {
+   "id": "kr-earn-est-000720-2027-01-08",
+   "date": "2027-01-08",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "현대건설 실적발표 예상",
+   "ticker": "000720",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=000720"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=000720"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=000720"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4"
+    }
+   ]
+  },
+  {
    "id": "kr-earn-est-373220-2027-01-11",
    "date": "2027-01-11",
    "market": "KR",
@@ -198,6 +276,45 @@
    ]
   },
   {
+   "id": "kr-earn-est-003490-2027-01-15",
+   "date": "2027-01-15",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "대한항공 실적발표 예상",
+   "ticker": "003490",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=003490"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=003490"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=003490"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5"
+    }
+   ]
+  },
+  {
    "id": "kr-earn-est-329180-2027-01-18",
    "date": "2027-01-18",
    "market": "KR",
@@ -233,6 +350,84 @@
     {
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-028050-2027-01-18",
+   "date": "2027-01-18",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "삼성E&A 실적발표 예상",
+   "ticker": "028050",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=028050"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=028050"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=028050"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%82%BC%EC%84%B1E%26A"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-267260-2027-01-20",
+   "date": "2027-01-20",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "HD현대일렉트릭 실적발표 예상",
+   "ticker": "267260",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=267260"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=267260"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=267260"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=HD%ED%98%84%EB%8C%80%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD"
     }
    ]
   },
@@ -350,6 +545,45 @@
     {
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%82%BC%EC%84%B1%EC%97%90%EC%8A%A4%EB%94%94%EC%97%90%EC%8A%A4"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-011070-2027-01-22",
+   "date": "2027-01-22",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "LG이노텍 실적발표 예상",
+   "ticker": "011070",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=011070"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=011070"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=011070"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=LG%EC%9D%B4%EB%85%B8%ED%85%8D"
     }
    ]
   },
@@ -549,6 +783,162 @@
    ]
   },
   {
+   "id": "kr-earn-est-042660-2027-01-25",
+   "date": "2027-01-25",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "한화오션 실적발표 예상",
+   "ticker": "042660",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=042660"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=042660"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=042660"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-010950-2027-01-25",
+   "date": "2027-01-25",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "S-Oil 실적발표 예상",
+   "ticker": "010950",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=010950"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=010950"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=010950"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=S-Oil"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-064400-2027-01-27",
+   "date": "2027-01-27",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "LG씨엔에스 실적발표 예상",
+   "ticker": "064400",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=064400"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=064400"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=064400"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=LG%EC%94%A8%EC%97%94%EC%97%90%EC%8A%A4"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-096770-2027-01-28",
+   "date": "2027-01-28",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "SK이노베이션 실적발표 예상",
+   "ticker": "096770",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=096770"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=096770"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=096770"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=SK%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98"
+    }
+   ]
+  },
+  {
    "id": "kr-earn-est-005490-2027-01-29",
    "date": "2027-01-29",
    "market": "KR",
@@ -588,6 +978,162 @@
    ]
   },
   {
+   "id": "kr-earn-est-051910-2027-01-29",
+   "date": "2027-01-29",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "LG화학 실적발표 예상",
+   "ticker": "051910",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=051910"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=051910"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=051910"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=LG%ED%99%94%ED%95%99"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-086280-2027-01-29",
+   "date": "2027-01-29",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "현대글로비스 실적발표 예상",
+   "ticker": "086280",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=086280"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=086280"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=086280"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%98%84%EB%8C%80%EA%B8%80%EB%A1%9C%EB%B9%84%EC%8A%A4"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-003670-2027-01-29",
+   "date": "2027-01-29",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "포스코퓨처엠 실적발표 예상",
+   "ticker": "003670",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=003670"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=003670"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=003670"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%93%A8%EC%B2%98%EC%97%A0"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-047050-2027-01-29",
+   "date": "2027-01-29",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "포스코인터내셔널 실적발표 예상",
+   "ticker": "047050",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=047050"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=047050"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=047050"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%8F%AC%EC%8A%A4%EC%BD%94%EC%9D%B8%ED%84%B0%EB%82%B4%EC%85%94%EB%84%90"
+    }
+   ]
+  },
+  {
    "id": "kr-earn-est-086790-2027-02-01",
    "date": "2027-02-01",
    "market": "KR",
@@ -623,6 +1169,435 @@
     {
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%98%EB%82%98%EA%B8%88%EC%9C%B5%EC%A7%80%EC%A3%BC"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-298040-2027-02-01",
+   "date": "2027-02-01",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "효성중공업 실적발표 예상",
+   "ticker": "298040",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=298040"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=298040"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=298040"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%9A%A8%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-042700-2027-02-01",
+   "date": "2027-02-01",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "한미반도체 실적발표 예상",
+   "ticker": "042700",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=042700"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=042700"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=042700"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%EB%AF%B8%EB%B0%98%EB%8F%84%EC%B2%B4"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-307950-2027-02-01",
+   "date": "2027-02-01",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "현대오토에버 실적발표 예상",
+   "ticker": "307950",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=307950"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=307950"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=307950"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%98%84%EB%8C%80%EC%98%A4%ED%86%A0%EC%97%90%EB%B2%84"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-064350-2027-02-01",
+   "date": "2027-02-01",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "현대로템 실적발표 예상",
+   "ticker": "064350",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=064350"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=064350"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=064350"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-278470-2027-02-04",
+   "date": "2027-02-04",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "에이피알 실적발표 예상",
+   "ticker": "278470",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=278470"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=278470"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=278470"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%97%90%EC%9D%B4%ED%94%BC%EC%95%8C"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-323410-2027-02-04",
+   "date": "2027-02-04",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "카카오뱅크 실적발표 예상",
+   "ticker": "323410",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=323410"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=323410"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=323410"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%B9%B4%EC%B9%B4%EC%98%A4%EB%B1%85%ED%81%AC"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-443060-2027-02-04",
+   "date": "2027-02-04",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "HD현대마린솔루션 실적발표 예상",
+   "ticker": "443060",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=443060"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=443060"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=443060"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=HD%ED%98%84%EB%8C%80%EB%A7%88%EB%A6%B0%EC%86%94%EB%A3%A8%EC%85%98"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-161390-2027-02-04",
+   "date": "2027-02-04",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "한국타이어앤테크놀로지 실적발표 예상",
+   "ticker": "161390",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=161390"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=161390"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=161390"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%EA%B5%AD%ED%83%80%EC%9D%B4%EC%96%B4%EC%95%A4%ED%85%8C%ED%81%AC%EB%86%80%EB%A1%9C%EC%A7%80"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-039490-2027-02-04",
+   "date": "2027-02-04",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "키움증권 실적발표 예상",
+   "ticker": "039490",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=039490"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=039490"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=039490"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-128940-2027-02-04",
+   "date": "2027-02-04",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "한미약품 실적발표 예상",
+   "ticker": "128940",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=128940"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=128940"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=128940"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-377300-2027-02-04",
+   "date": "2027-02-04",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "카카오페이 실적발표 예상",
+   "ticker": "377300",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=377300"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=377300"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=377300"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%8E%98%EC%9D%B4"
     }
    ]
   },
@@ -744,6 +1719,396 @@
    ]
   },
   {
+   "id": "kr-earn-est-010130-2027-02-05",
+   "date": "2027-02-05",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "고려아연 실적발표 예상",
+   "ticker": "010130",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=010130"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=010130"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=010130"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EA%B3%A0%EB%A0%A4%EC%95%84%EC%97%B0"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-033780-2027-02-05",
+   "date": "2027-02-05",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "KT&G 실적발표 예상",
+   "ticker": "033780",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=033780"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=033780"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=033780"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=KT%26G"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-003550-2027-02-05",
+   "date": "2027-02-05",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "LG 실적발표 예상",
+   "ticker": "003550",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=003550"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=003550"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=003550"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=LG"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-017670-2027-02-05",
+   "date": "2027-02-05",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "SK텔레콤 실적발표 예상",
+   "ticker": "017670",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=017670"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=017670"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=017670"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=SK%ED%85%94%EB%A0%88%EC%BD%A4"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-180640-2027-02-05",
+   "date": "2027-02-05",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "한진칼 실적발표 예상",
+   "ticker": "180640",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=180640"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=180640"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=180640"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%EC%A7%84%EC%B9%BC"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-047810-2027-02-05",
+   "date": "2027-02-05",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "한국항공우주 실적발표 예상",
+   "ticker": "047810",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=047810"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=047810"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=047810"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EC%9A%B0%EC%A3%BC"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-032640-2027-02-05",
+   "date": "2027-02-05",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "LG유플러스 실적발표 예상",
+   "ticker": "032640",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=032640"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=032640"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=032640"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=LG%EC%9C%A0%ED%94%8C%EB%9F%AC%EC%8A%A4"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-009830-2027-02-05",
+   "date": "2027-02-05",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "한화솔루션 실적발표 예상",
+   "ticker": "009830",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=009830"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=009830"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=009830"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%ED%99%94%EC%86%94%EB%A3%A8%EC%85%98"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-029780-2027-02-05",
+   "date": "2027-02-05",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "삼성카드 실적발표 예상",
+   "ticker": "029780",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=029780"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=029780"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=029780"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%82%BC%EC%84%B1%EC%B9%B4%EB%93%9C"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-271560-2027-02-05",
+   "date": "2027-02-05",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "오리온 실적발표 예상",
+   "ticker": "271560",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=271560"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=271560"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=271560"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%98%A4%EB%A6%AC%EC%98%A8"
+    }
+   ]
+  },
+  {
    "id": "kr-earn-est-035420-2027-02-08",
    "date": "2027-02-08",
    "market": "KR",
@@ -822,6 +2187,240 @@
    ]
   },
   {
+   "id": "kr-earn-est-272210-2027-02-08",
+   "date": "2027-02-08",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "한화시스템 실적발표 예상",
+   "ticker": "272210",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=272210"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=272210"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=272210"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-267250-2027-02-08",
+   "date": "2027-02-08",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "HD현대 실적발표 예상",
+   "ticker": "267250",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=267250"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=267250"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=267250"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=HD%ED%98%84%EB%8C%80"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-090430-2027-02-08",
+   "date": "2027-02-08",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "아모레퍼시픽 실적발표 예상",
+   "ticker": "090430",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=090430"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=090430"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=090430"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%95%84%EB%AA%A8%EB%A0%88%ED%8D%BC%EC%8B%9C%ED%94%BD"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-326030-2027-02-08",
+   "date": "2027-02-08",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "SK바이오팜 실적발표 예상",
+   "ticker": "326030",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=326030"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=326030"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=326030"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=SK%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8C%9C"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-021240-2027-02-08",
+   "date": "2027-02-08",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "코웨이 실적발표 예상",
+   "ticker": "021240",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=021240"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=021240"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=021240"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%BD%94%EC%9B%A8%EC%9D%B4"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-047040-2027-02-08",
+   "date": "2027-02-08",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "대우건설 실적발표 예상",
+   "ticker": "047040",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=047040"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=047040"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=047040"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EB%8C%80%EC%9A%B0%EA%B1%B4%EC%84%A4"
+    }
+   ]
+  },
+  {
    "id": "kr-earn-est-012450-2027-02-09",
    "date": "2027-02-09",
    "market": "KR",
@@ -857,6 +2456,162 @@
     {
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-259960-2027-02-09",
+   "date": "2027-02-09",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "크래프톤 실적발표 예상",
+   "ticker": "259960",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=259960"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=259960"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=259960"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%81%AC%EB%9E%98%ED%94%84%ED%86%A4"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-000880-2027-02-09",
+   "date": "2027-02-09",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "한화 실적발표 예상",
+   "ticker": "000880",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=000880"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=000880"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=000880"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%ED%99%94"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-030200-2027-02-10",
+   "date": "2027-02-10",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "KT 실적발표 예상",
+   "ticker": "030200",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=030200"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=030200"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=030200"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=KT"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-078930-2027-02-10",
+   "date": "2027-02-10",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "GS 실적발표 예상",
+   "ticker": "078930",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=078930"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=078930"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=078930"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=GS"
     }
    ]
   },
@@ -900,6 +2655,45 @@
    ]
   },
   {
+   "id": "kr-earn-est-006260-2027-02-11",
+   "date": "2027-02-11",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "LS 실적발표 예상",
+   "ticker": "006260",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=006260"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=006260"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=006260"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=LS"
+    }
+   ]
+  },
+  {
    "id": "kr-earn-est-000810-2027-02-12",
    "date": "2027-02-12",
    "market": "KR",
@@ -935,6 +2729,201 @@
     {
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%82%BC%EC%84%B1%ED%99%94%EC%9E%AC"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-035720-2027-02-12",
+   "date": "2027-02-12",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "카카오 실적발표 예상",
+   "ticker": "035720",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=035720"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=035720"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=035720"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%B9%B4%EC%B9%B4%EC%98%A4"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-352820-2027-02-12",
+   "date": "2027-02-12",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "하이브 실적발표 예상",
+   "ticker": "352820",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=352820"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=352820"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=352820"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%98%EC%9D%B4%EB%B8%8C"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-079550-2027-02-15",
+   "date": "2027-02-15",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "LIG디펜스앤에어로스페이스 실적발표 예상",
+   "ticker": "079550",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=079550"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=079550"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=079550"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=LIG%EB%94%94%ED%8E%9C%EC%8A%A4%EC%95%A4%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-005830-2027-02-22",
+   "date": "2027-02-22",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "DB손해보험 실적발표 예상",
+   "ticker": "005830",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=005830"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=005830"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=005830"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=DB%EC%86%90%ED%95%B4%EB%B3%B4%ED%97%98"
+    }
+   ]
+  },
+  {
+   "id": "kr-earn-est-015760-2027-02-26",
+   "date": "2027-02-26",
+   "market": "KR",
+   "cat": "earnings",
+   "title": "한국전력 실적발표 예상",
+   "ticker": "015760",
+   "session": "unknown",
+   "imp": 2,
+   "status": "estimated",
+   "index": [
+    "코스피 시총상위"
+   ],
+   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
+   "checklist": [
+    "기업 IR 또는 유선으로 실제 발표일 확인",
+    "컨센서스와 직전 분기 수치 비교표 준비",
+    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
+   ],
+   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
+   "links": [
+    {
+     "label": "네이버 금융",
+     "url": "https://finance.naver.com/item/main.naver?code=015760"
+    },
+    {
+     "label": "종목 공시·뉴스",
+     "url": "https://finance.naver.com/item/news_notice.naver?code=015760"
+    },
+    {
+     "label": "컨센서스·기업분석",
+     "url": "https://finance.naver.com/item/coinfo.naver?code=015760"
+    },
+    {
+     "label": "DART 공시 검색",
+     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%EA%B5%AD%EC%A0%84%EB%A0%A5"
     }
    ]
   }
