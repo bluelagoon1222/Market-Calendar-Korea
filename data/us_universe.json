@@ -41,9 +41,6 @@
  "ALB": [
   "SP500"
  ],
- "ARE": [
-  "SP500"
- ],
  "ALGN": [
   "SP500"
  ],
@@ -307,6 +304,9 @@
   "SP500"
  ],
  "CHTR": [
+  "SP500"
+ ],
+ "LNG": [
   "SP500"
  ],
  "CVX": [
@@ -1017,9 +1017,6 @@
  "MS": [
   "SP500"
  ],
- "MOS": [
-  "SP500"
- ],
  "MSI": [
   "SP500"
  ],
@@ -1249,6 +1246,9 @@
   "SP500"
  ],
  "ROK": [
+  "SP500"
+ ],
+ "ROIV": [
   "SP500"
  ],
  "ROL": [
@@ -1594,7 +1594,34 @@
  "ZTS": [
   "SP500"
  ],
- "ARM": [
+ "DIA": [
+  "NDX"
+ ],
+ "TRI": [
+  "NDX"
+ ],
+ "QQQ": [
+  "NDX"
+ ],
+ "ANT": [
+  "NDX"
+ ],
+ "MELI": [
+  "NDX"
+ ],
+ "MSTR": [
+  "NDX"
+ ],
+ "MDLN": [
+  "NDX"
+ ],
+ "ASML": [
+  "NDX"
+ ],
+ "FER": [
+  "NDX"
+ ],
+ "RKLB": [
   "NDX"
  ],
  "NBIS": [
@@ -1606,49 +1633,22 @@
  "SMH": [
   "NDX"
  ],
- "ANT": [
+ "SPY": [
   "NDX"
  ],
- "MSTR": [
+ "ALAB": [
   "NDX"
  ],
- "TRI": [
+ "SPCX": [
   "NDX"
  ],
- "MDLN": [
+ "ARM": [
   "NDX"
  ],
  "CCEP": [
   "NDX"
  ],
  "SHOP": [
-  "NDX"
- ],
- "SPCX": [
-  "NDX"
- ],
- "FER": [
-  "NDX"
- ],
- "RKLB": [
-  "NDX"
- ],
- "QQQ": [
-  "NDX"
- ],
- "MELI": [
-  "NDX"
- ],
- "ALAB": [
-  "NDX"
- ],
- "ASML": [
-  "NDX"
- ],
- "SPY": [
-  "NDX"
- ],
- "DIA": [
   "NDX"
  ]
 }
