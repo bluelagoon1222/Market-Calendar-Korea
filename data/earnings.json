@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T16:46:54",
- "count": 146,
+ "generated_at": "2026-12-23T03:31:08",
+ "count": 123,
  "events": [
   {
    "id": "kr-earn-est-009540-2026-12-30",
@@ -39,17 +39,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=HD%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91"
     }
-   ],
-   "metrics": {
-    "PER": "5.50배",
-    "EPS": "48,585원",
-    "추정PER": "5.04배",
-    "추정EPS": "53,005원",
-    "PBR": "1.27배",
-    "BPS": "210,579원",
-    "배당수익률": "5.97%",
-    "현재가": "267,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-005380-2027-01-04",
@@ -88,17 +78,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%98%84%EB%8C%80%EC%B0%A8"
     }
-   ],
-   "metrics": {
-    "PER": "10.90배",
-    "EPS": "28,621원",
-    "추정PER": "9.50배",
-    "추정EPS": "32,853원",
-    "PBR": "0.70배",
-    "BPS": "443,872원",
-    "배당수익률": "3.19%",
-    "현재가": "312,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-000270-2027-01-04",
@@ -137,17 +117,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EA%B8%B0%EC%95%84"
     }
-   ],
-   "metrics": {
-    "PER": "5.97배",
-    "EPS": "17,708원",
-    "추정PER": "5.94배",
-    "추정EPS": "17,804원",
-    "PBR": "0.66배",
-    "BPS": "160,222원",
-    "배당수익률": "6.59%",
-    "현재가": "105,700원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-005930-2027-01-08",
@@ -186,17 +156,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90"
     }
-   ],
-   "metrics": {
-    "PER": "5.58배",
-    "EPS": "31,809원",
-    "추정PER": "3.92배",
-    "추정EPS": "45,308원",
-    "PBR": "1.91배",
-    "BPS": "92,903원",
-    "배당수익률": "3.19%",
-    "현재가": "177,600원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-066570-2027-01-08",
@@ -235,17 +195,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=LG%EC%A0%84%EC%9E%90"
     }
-   ],
-   "metrics": {
-    "PER": "22.68배",
-    "EPS": "7,324원",
-    "추정PER": "15.43배",
-    "추정EPS": "10,768원",
-    "PBR": "1.21배",
-    "BPS": "137,740원",
-    "배당수익률": "0.80%",
-    "현재가": "166,100원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-000720-2027-01-08",
@@ -284,17 +234,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%98%84%EB%8C%80%EA%B1%B4%EC%84%A4"
     }
-   ],
-   "metrics": {
-    "PER": "21.29배",
-    "EPS": "3,940원",
-    "추정PER": "21.74배",
-    "추정EPS": "3,859원",
-    "PBR": "1.04배",
-    "BPS": "80,327원",
-    "배당수익률": "0.95%",
-    "현재가": "83,900원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-373220-2027-01-11",
@@ -333,17 +273,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=LG%EC%97%90%EB%84%88%EC%A7%80%EC%86%94%EB%A3%A8%EC%85%98"
     }
-   ],
-   "metrics": {
-    "PER": "N/A",
-    "EPS": "-10,307원",
-    "추정PER": "-70.31배",
-    "추정EPS": "-4,935원",
-    "PBR": "4.31배",
-    "BPS": "80,543원",
-    "배당수익률": "N/A",
-    "현재가": "347,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-036460-2027-01-11",
@@ -382,17 +312,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC"
     }
-   ],
-   "metrics": {
-    "PER": "4.56배",
-    "EPS": "8,098원",
-    "추정PER": "2.33배",
-    "추정EPS": "15,823원",
-    "PBR": "0.28배",
-    "BPS": "133,969원",
-    "배당수익률": "3.19%",
-    "현재가": "36,900원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-004170-2027-01-11",
@@ -431,17 +351,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%8B%A0%EC%84%B8%EA%B3%84"
     }
-   ],
-   "metrics": {
-    "PER": "10.56배",
-    "EPS": "26,379원",
-    "추정PER": "6.34배",
-    "추정EPS": "43,952원",
-    "PBR": "0.48배",
-    "BPS": "583,211원",
-    "배당수익률": "4.00%",
-    "현재가": "278,500원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-003490-2027-01-15",
@@ -480,17 +390,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5"
     }
-   ],
-   "metrics": {
-    "PER": "11.37배",
-    "EPS": "2,607원",
-    "추정PER": "18.13배",
-    "추정EPS": "1,635원",
-    "PBR": "0.95배",
-    "BPS": "31,051원",
-    "배당수익률": "2.53%",
-    "현재가": "29,650원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-329180-2027-01-18",
@@ -529,17 +429,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85"
     }
-   ],
-   "metrics": {
-    "PER": "11.69배",
-    "EPS": "23,859원",
-    "추정PER": "10.52배",
-    "추정EPS": "26,531원",
-    "PBR": "2.86배",
-    "BPS": "97,383원",
-    "배당수익률": "3.65%",
-    "현재가": "279,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-028050-2027-01-18",
@@ -578,17 +468,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%82%BC%EC%84%B1E%26A"
     }
-   ],
-   "metrics": {
-    "PER": "18.90배",
-    "EPS": "3,772원",
-    "추정PER": "16.02배",
-    "추정EPS": "4,450원",
-    "PBR": "2.75배",
-    "BPS": "25,899원",
-    "배당수익률": "1.09%",
-    "현재가": "71,300원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-267260-2027-01-20",
@@ -627,17 +507,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=HD%ED%98%84%EB%8C%80%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD"
     }
-   ],
-   "metrics": {
-    "PER": "23.39배",
-    "EPS": "23,385원",
-    "추정PER": "22.84배",
-    "추정EPS": "23,944원",
-    "PBR": "8.54배",
-    "BPS": "64,055원",
-    "배당수익률": "1.59%",
-    "현재가": "547,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-207940-2027-01-21",
@@ -676,17 +546,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%82%BC%EC%84%B1%EB%B0%94%EC%9D%B4%EC%98%A4%EB%A1%9C%EC%A7%81%EC%8A%A4"
     }
-   ],
-   "metrics": {
-    "PER": "38.32배",
-    "EPS": "36,792원",
-    "추정PER": "36.00배",
-    "추정EPS": "39,168원",
-    "PBR": "7.57배",
-    "BPS": "186,350원",
-    "배당수익률": "N/A",
-    "현재가": "1,410,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-009420-2027-01-21",
@@ -725,17 +585,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%EC%98%AC%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8C%8C%EB%A7%88"
     }
-   ],
-   "metrics": {
-    "PER": "N/A",
-    "EPS": "-424원",
-    "추정PER": "-210.00배",
-    "추정EPS": "-270원",
-    "PBR": "18.72배",
-    "BPS": "3,029원",
-    "배당수익률": "N/A",
-    "현재가": "56,700원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-066970-2027-01-21",
@@ -774,17 +624,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%97%98%EC%95%A4%EC%97%90%ED%94%84"
     }
-   ],
-   "metrics": {
-    "PER": "N/A",
-    "EPS": "-5,932원",
-    "추정PER": "-28.12배",
-    "추정EPS": "-2,486원",
-    "PBR": "3.71배",
-    "BPS": "18,834원",
-    "배당수익률": "N/A",
-    "현재가": "69,900원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-028260-2027-01-22",
@@ -823,17 +663,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0"
     }
-   ],
-   "metrics": {
-    "PER": "18.66배",
-    "EPS": "16,664원",
-    "추정PER": "16.83배",
-    "추정EPS": "18,478원",
-    "PBR": "0.58배",
-    "BPS": "538,678원",
-    "배당수익률": "0.89%",
-    "현재가": "311,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-018260-2027-01-22",
@@ -872,17 +702,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%82%BC%EC%84%B1%EC%97%90%EC%8A%A4%EB%94%94%EC%97%90%EC%8A%A4"
     }
-   ],
-   "metrics": {
-    "PER": "35.54배",
-    "EPS": "8,145원",
-    "추정PER": "33.34배",
-    "추정EPS": "8,683원",
-    "PBR": "2.22배",
-    "BPS": "130,165원",
-    "배당수익률": "1.10%",
-    "현재가": "289,500원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-011070-2027-01-22",
@@ -921,17 +741,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=LG%EC%9D%B4%EB%85%B8%ED%85%8D"
     }
-   ],
-   "metrics": {
-    "PER": "12.51배",
-    "EPS": "26,618원",
-    "추정PER": "12.59배",
-    "추정EPS": "26,440원",
-    "PBR": "1.28배",
-    "BPS": "259,727원",
-    "배당수익률": "0.55%",
-    "현재가": "333,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-004020-2027-01-22",
@@ -970,17 +780,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%98%84%EB%8C%80%EC%A0%9C%EC%B2%A0"
     }
-   ],
-   "metrics": {
-    "PER": "82.63배",
-    "EPS": "377원",
-    "추정PER": "42.50배",
-    "추정EPS": "733원",
-    "PBR": "0.21배",
-    "BPS": "145,950원",
-    "배당수익률": "1.66%",
-    "현재가": "31,150원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-034220-2027-01-22",
@@ -1019,17 +819,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=LG%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4"
     }
-   ],
-   "metrics": {
-    "PER": "N/A",
-    "EPS": "-1,169원",
-    "추정PER": "-40.12배",
-    "추정EPS": "-172원",
-    "PBR": "0.55배",
-    "BPS": "12,456원",
-    "배당수익률": "N/A",
-    "현재가": "6,900원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-000660-2027-01-25",
@@ -1068,17 +858,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4"
     }
-   ],
-   "metrics": {
-    "PER": "4.47배",
-    "EPS": "261,625원",
-    "추정PER": "3.30배",
-    "추정EPS": "354,185원",
-    "PBR": "2.70배",
-    "BPS": "433,826원",
-    "배당수익률": "1.81%",
-    "현재가": "1,170,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-009150-2027-01-25",
@@ -1117,17 +897,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0"
     }
-   ],
-   "metrics": {
-    "PER": "57.50배",
-    "EPS": "16,190원",
-    "추정PER": "41.51배",
-    "추정EPS": "22,426원",
-    "PBR": "6.88배",
-    "BPS": "135,241원",
-    "배당수익률": "0.24%",
-    "현재가": "931,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-012330-2027-01-25",
@@ -1166,17 +936,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4"
     }
-   ],
-   "metrics": {
-    "PER": "12.18배",
-    "EPS": "36,399원",
-    "추정PER": "11.04배",
-    "추정EPS": "40,187원",
-    "PBR": "0.79배",
-    "BPS": "560,786원",
-    "배당수익률": "1.45%",
-    "현재가": "443,500원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-006400-2027-01-25",
@@ -1215,17 +975,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%82%BC%EC%84%B1SDI"
     }
-   ],
-   "metrics": {
-    "PER": "61.00배",
-    "EPS": "7,180원",
-    "추정PER": "42.01배",
-    "추정EPS": "10,426원",
-    "PBR": "1.50배",
-    "BPS": "291,198원",
-    "배당수익률": "N/A",
-    "현재가": "438,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-010120-2027-01-25",
@@ -1264,17 +1014,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=LS%20ELECTRIC"
     }
-   ],
-   "metrics": {
-    "PER": "48.98배",
-    "EPS": "3,091원",
-    "추정PER": "40.60배",
-    "추정EPS": "3,729원",
-    "PBR": "8.97배",
-    "BPS": "16,872원",
-    "배당수익률": "0.38%",
-    "현재가": "151,400원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-042660-2027-01-25",
@@ -1313,17 +1053,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98"
     }
-   ],
-   "metrics": {
-    "PER": "8.11배",
-    "EPS": "6,364원",
-    "추정PER": "9.32배",
-    "추정EPS": "5,539원",
-    "PBR": "2.13배",
-    "BPS": "24,248원",
-    "배당수익률": "N/A",
-    "현재가": "51,600원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-010950-2027-01-25",
@@ -1362,17 +1092,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=S-Oil"
     }
-   ],
-   "metrics": {
-    "PER": "3.76배",
-    "EPS": "24,838원",
-    "추정PER": "3.10배",
-    "추정EPS": "30,173원",
-    "PBR": "0.95배",
-    "BPS": "98,125원",
-    "배당수익률": "1.20%",
-    "현재가": "93,400원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-012750-2027-01-25",
@@ -1411,17 +1131,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%97%90%EC%8A%A4%EC%9B%90"
     }
-   ],
-   "metrics": {
-    "PER": "24.36배",
-    "EPS": "4,052원",
-    "추정PER": "23.21배",
-    "추정EPS": "4,253원",
-    "PBR": "1.89배",
-    "BPS": "52,223원",
-    "배당수익률": "3.22%",
-    "현재가": "98,700원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-035250-2027-01-25",
@@ -1460,17 +1170,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EA%B0%95%EC%9B%90%EB%9E%9C%EB%93%9C"
     }
-   ],
-   "metrics": {
-    "PER": "13.28배",
-    "EPS": "1,006원",
-    "추정PER": "14.09배",
-    "추정EPS": "948원",
-    "PBR": "0.68배",
-    "BPS": "19,708원",
-    "배당수익률": "7.12%",
-    "현재가": "13,360원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-020150-2027-01-25",
@@ -1509,66 +1209,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EB%A1%AF%EB%8D%B0%EC%97%90%EB%84%88%EC%A7%80%EB%A8%B8%ED%8B%B0%EB%A6%AC%EC%96%BC%EC%A6%88"
     }
-   ],
-   "metrics": {
-    "PER": "171.54배",
-    "EPS": "260원",
-    "추정PER": "424.76배",
-    "추정EPS": "105원",
-    "PBR": "1.44배",
-    "BPS": "31,015원",
-    "배당수익률": "N/A",
-    "현재가": "44,600원"
-   }
-  },
-  {
-   "id": "kr-earn-est-218410-2027-01-26",
-   "date": "2027-01-26",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "RFHIC 실적발표 예상",
-   "ticker": "218410",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=218410"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=218410"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=218410"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=RFHIC"
-    }
-   ],
-   "metrics": {
-    "PER": "50.16배",
-    "EPS": "1,593원",
-    "추정PER": "44.39배",
-    "추정EPS": "1,800원",
-    "PBR": "5.48배",
-    "BPS": "14,582원",
-    "배당수익률": "0.48%",
-    "현재가": "79,900원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-064400-2027-01-27",
@@ -1607,17 +1248,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=LG%EC%94%A8%EC%97%94%EC%97%90%EC%8A%A4"
     }
-   ],
-   "metrics": {
-    "PER": "20.50배",
-    "EPS": "4,737원",
-    "추정PER": "20.39배",
-    "추정EPS": "4,762원",
-    "PBR": "3.11배",
-    "BPS": "31,195원",
-    "배당수익률": "1.88%",
-    "현재가": "97,100원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-096770-2027-01-28",
@@ -1656,17 +1287,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=SK%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98"
     }
-   ],
-   "metrics": {
-    "PER": "10.29배",
-    "EPS": "8,963원",
-    "추정PER": "3.52배",
-    "추정EPS": "26,213원",
-    "PBR": "0.61배",
-    "BPS": "149,961원",
-    "배당수익률": "N/A",
-    "현재가": "92,200원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-022100-2027-01-28",
@@ -1705,17 +1326,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%8F%AC%EC%8A%A4%EC%BD%94DX"
     }
-   ],
-   "metrics": {
-    "PER": "115.25배",
-    "EPS": "200원",
-    "추정PER": "N/A",
-    "추정EPS": "N/A",
-    "PBR": "6.02배",
-    "BPS": "3,830원",
-    "배당수익률": "0.77%",
-    "현재가": "23,050원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-051900-2027-01-28",
@@ -1754,17 +1365,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=LG%EC%83%9D%ED%99%9C%EA%B1%B4%EA%B0%95"
     }
-   ],
-   "metrics": {
-    "PER": "N/A",
-    "EPS": "-4,941원",
-    "추정PER": "27.70배",
-    "추정EPS": "8,413원",
-    "PBR": "0.71배",
-    "BPS": "328,640원",
-    "배당수익률": "1.06%",
-    "현재가": "233,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-005490-2027-01-29",
@@ -1803,17 +1404,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=POSCO%ED%99%80%EB%94%A9%EC%8A%A4"
     }
-   ],
-   "metrics": {
-    "PER": "18.72배",
-    "EPS": "14,587원",
-    "추정PER": "12.86배",
-    "추정EPS": "21,229원",
-    "PBR": "0.37배",
-    "BPS": "742,630원",
-    "배당수익률": "3.11%",
-    "현재가": "273,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-051910-2027-01-29",
@@ -1852,17 +1443,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=LG%ED%99%94%ED%95%99"
     }
-   ],
-   "metrics": {
-    "PER": "N/A",
-    "EPS": "-29,125원",
-    "추정PER": "-30.78배",
-    "추정EPS": "-8,561원",
-    "PBR": "0.65배",
-    "BPS": "406,427원",
-    "배당수익률": "0.75%",
-    "현재가": "263,500원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-086280-2027-01-29",
@@ -1901,17 +1482,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%98%84%EB%8C%80%EA%B8%80%EB%A1%9C%EB%B9%84%EC%8A%A4"
     }
-   ],
-   "metrics": {
-    "PER": "9.81배",
-    "EPS": "22,987원",
-    "추정PER": "9.83배",
-    "추정EPS": "22,950원",
-    "PBR": "1.53배",
-    "BPS": "146,935원",
-    "배당수익률": "2.58%",
-    "현재가": "225,500원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-003670-2027-01-29",
@@ -1950,17 +1521,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%93%A8%EC%B2%98%EC%97%A0"
     }
-   ],
-   "metrics": {
-    "PER": "343.74배",
-    "EPS": "503원",
-    "추정PER": "343.06배",
-    "추정EPS": "504원",
-    "PBR": "3.86배",
-    "BPS": "44,777원",
-    "배당수익률": "0.14%",
-    "현재가": "172,900원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-047050-2027-01-29",
@@ -1999,17 +1560,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%8F%AC%EC%8A%A4%EC%BD%94%EC%9D%B8%ED%84%B0%EB%82%B4%EC%85%94%EB%84%90"
     }
-   ],
-   "metrics": {
-    "PER": "8.50배",
-    "EPS": "5,795원",
-    "추정PER": "8.26배",
-    "추정EPS": "5,959원",
-    "PBR": "1.25배",
-    "BPS": "39,505원",
-    "배당수익률": "5.03%",
-    "현재가": "49,250원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-353200-2027-01-29",
@@ -2048,17 +1599,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EB%8C%80%EB%8D%95%EC%A0%84%EC%9E%90"
     }
-   ],
-   "metrics": {
-    "PER": "22.10배",
-    "EPS": "3,556원",
-    "추정PER": "17.38배",
-    "추정EPS": "4,522원",
-    "PBR": "3.94배",
-    "BPS": "19,955원",
-    "배당수익률": "0.59%",
-    "현재가": "78,600원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-011780-2027-01-29",
@@ -2097,17 +1638,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EA%B8%88%ED%98%B8%EC%84%9D%EC%9C%A0%ED%99%94%ED%95%99"
     }
-   ],
-   "metrics": {
-    "PER": "7.80배",
-    "EPS": "13,153원",
-    "추정PER": "7.05배",
-    "추정EPS": "14,546원",
-    "PBR": "0.39배",
-    "BPS": "263,405원",
-    "배당수익률": "1.67%",
-    "현재가": "102,600원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-086790-2027-02-01",
@@ -2146,17 +1677,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%98%EB%82%98%EA%B8%88%EC%9C%B5%EC%A7%80%EC%A3%BC"
     }
-   ],
-   "metrics": {
-    "PER": "7.28배",
-    "EPS": "15,189원",
-    "추정PER": "6.91배",
-    "추정EPS": "16,009원",
-    "PBR": "0.64배",
-    "BPS": "172,601원",
-    "배당수익률": "4.36%",
-    "현재가": "110,600원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-298040-2027-02-01",
@@ -2195,17 +1716,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%9A%A8%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85"
     }
-   ],
-   "metrics": {
-    "PER": "31.09배",
-    "EPS": "70,186원",
-    "추정PER": "26.58배",
-    "추정EPS": "82,077원",
-    "PBR": "7.53배",
-    "BPS": "289,626원",
-    "배당수익률": "0.34%",
-    "현재가": "2,182,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-042700-2027-02-01",
@@ -2244,17 +1755,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%EB%AF%B8%EB%B0%98%EB%8F%84%EC%B2%B4"
     }
-   ],
-   "metrics": {
-    "PER": "83.16배",
-    "EPS": "2,007원",
-    "추정PER": "N/A",
-    "추정EPS": "N/A",
-    "PBR": "20.25배",
-    "BPS": "8,240원",
-    "배당수익률": "0.45%",
-    "현재가": "166,900원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-307950-2027-02-01",
@@ -2293,17 +1794,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%98%84%EB%8C%80%EC%98%A4%ED%86%A0%EC%97%90%EB%B2%84"
     }
-   ],
-   "metrics": {
-    "PER": "68.86배",
-    "EPS": "6,680원",
-    "추정PER": "62.64배",
-    "추정EPS": "7,344원",
-    "PBR": "6.61배",
-    "BPS": "69,639원",
-    "배당수익률": "0.40%",
-    "현재가": "460,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-064350-2027-02-01",
@@ -2342,17 +1833,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C"
     }
-   ],
-   "metrics": {
-    "PER": "9.90배",
-    "EPS": "7,199원",
-    "추정PER": "9.84배",
-    "추정EPS": "7,247원",
-    "PBR": "2.18배",
-    "BPS": "32,779원",
-    "배당수익률": "0.86%",
-    "현재가": "71,300원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-004800-2027-02-01",
@@ -2391,17 +1872,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%9A%A8%EC%84%B1"
     }
-   ],
-   "metrics": {
-    "PER": "4.94배",
-    "EPS": "29,924원",
-    "추정PER": "N/A",
-    "추정EPS": "N/A",
-    "PBR": "0.92배",
-    "BPS": "160,099원",
-    "배당수익률": "3.39%",
-    "현재가": "147,700원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-196170-2027-02-02",
@@ -2440,66 +1911,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%95%8C%ED%85%8C%EC%98%A4%EC%A0%A0"
     }
-   ],
-   "metrics": {
-    "PER": "59.50배",
-    "EPS": "3,027원",
-    "추정PER": "45.77배",
-    "추정EPS": "3,935원",
-    "PBR": "23.25배",
-    "BPS": "7,746원",
-    "배당수익률": "0.16%",
-    "현재가": "180,100원"
-   }
-  },
-  {
-   "id": "kr-earn-est-098460-2027-02-02",
-   "date": "2027-02-02",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "고영 실적발표 예상",
-   "ticker": "098460",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=098460"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=098460"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=098460"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EA%B3%A0%EC%98%81"
-    }
-   ],
-   "metrics": {
-    "PER": "53.59배",
-    "EPS": "473원",
-    "추정PER": "40.43배",
-    "추정EPS": "627원",
-    "PBR": "4.68배",
-    "BPS": "5,417원",
-    "배당수익률": "0.53%",
-    "현재가": "25,350원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-018880-2027-02-03",
@@ -2538,17 +1950,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%EC%98%A8%EC%8B%9C%EC%8A%A4%ED%85%9C"
     }
-   ],
-   "metrics": {
-    "PER": "N/A",
-    "EPS": "-216원",
-    "추정PER": "27.63배",
-    "추정EPS": "133원",
-    "PBR": "1.06배",
-    "BPS": "3,462원",
-    "배당수익률": "N/A",
-    "현재가": "3,675원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-302440-2027-02-03",
@@ -2587,164 +1989,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=SK%EB%B0%94%EC%9D%B4%EC%98%A4%EC%82%AC%EC%9D%B4%EC%96%B8%EC%8A%A4"
     }
-   ],
-   "metrics": {
-    "PER": "N/A",
-    "EPS": "-1,258원",
-    "추정PER": "N/A",
-    "추정EPS": "N/A",
-    "PBR": "1.72배",
-    "BPS": "21,768원",
-    "배당수익률": "N/A",
-    "현재가": "37,450원"
-   }
-  },
-  {
-   "id": "kr-earn-est-095340-2027-02-03",
-   "date": "2027-02-03",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "ISC 실적발표 예상",
-   "ticker": "095340",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=095340"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=095340"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=095340"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=ISC"
-    }
-   ],
-   "metrics": {
-    "PER": "32.76배",
-    "EPS": "3,599원",
-    "추정PER": "30.79배",
-    "추정EPS": "3,829원",
-    "PBR": "4.22배",
-    "BPS": "27,950원",
-    "배당수익률": "0.69%",
-    "현재가": "117,900원"
-   }
-  },
-  {
-   "id": "kr-earn-est-064760-2027-02-03",
-   "date": "2027-02-03",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "티씨케이 실적발표 예상",
-   "ticker": "064760",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=064760"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=064760"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=064760"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%8B%B0%EC%94%A8%EC%BC%80%EC%9D%B4"
-    }
-   ],
-   "metrics": {
-    "PER": "22.08배",
-    "EPS": "7,888원",
-    "추정PER": "19.27배",
-    "추정EPS": "9,039원",
-    "PBR": "3.39배",
-    "BPS": "51,373원",
-    "배당수익률": "0.78%",
-    "현재가": "174,200원"
-   }
-  },
-  {
-   "id": "kr-earn-est-060370-2027-02-03",
-   "date": "2027-02-03",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "LS마린솔루션 실적발표 예상",
-   "ticker": "060370",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=060370"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=060370"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=060370"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=LS%EB%A7%88%EB%A6%B0%EC%86%94%EB%A3%A8%EC%85%98"
-    }
-   ],
-   "metrics": {
-    "PER": "59.54배",
-    "EPS": "388원",
-    "추정PER": "50.55배",
-    "추정EPS": "457원",
-    "PBR": "1.84배",
-    "BPS": "12,580원",
-    "배당수익률": "0.67%",
-    "현재가": "23,100원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-278470-2027-02-04",
@@ -2783,17 +2028,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%97%90%EC%9D%B4%ED%94%BC%EC%95%8C"
     }
-   ],
-   "metrics": {
-    "PER": "22.57배",
-    "EPS": "12,495원",
-    "추정PER": "19.48배",
-    "추정EPS": "14,476원",
-    "PBR": "15.90배",
-    "BPS": "17,736원",
-    "배당수익률": "1.41%",
-    "현재가": "282,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-323410-2027-02-04",
@@ -2832,17 +2067,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%B9%B4%EC%B9%B4%EC%98%A4%EB%B1%85%ED%81%AC"
     }
-   ],
-   "metrics": {
-    "PER": "17.84배",
-    "EPS": "1,205원",
-    "추정PER": "17.00배",
-    "추정EPS": "1,265원",
-    "PBR": "1.52배",
-    "BPS": "14,172원",
-    "배당수익률": "2.15%",
-    "현재가": "21,500원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-443060-2027-02-04",
@@ -2881,17 +2106,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=HD%ED%98%84%EB%8C%80%EB%A7%88%EB%A6%B0%EC%86%94%EB%A3%A8%EC%85%98"
     }
-   ],
-   "metrics": {
-    "PER": "31.29배",
-    "EPS": "6,407원",
-    "추정PER": "29.20배",
-    "추정EPS": "6,866원",
-    "PBR": "10.35배",
-    "BPS": "19,374원",
-    "배당수익률": "2.29%",
-    "현재가": "200,500원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-161390-2027-02-04",
@@ -2930,17 +2145,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%EA%B5%AD%ED%83%80%EC%9D%B4%EC%96%B4%EC%95%A4%ED%85%8C%ED%81%AC%EB%86%80%EB%A1%9C%EC%A7%80"
     }
-   ],
-   "metrics": {
-    "PER": "7.60배",
-    "EPS": "8,451원",
-    "추정PER": "6.59배",
-    "추정EPS": "9,736원",
-    "PBR": "0.64배",
-    "BPS": "100,625원",
-    "배당수익률": "4.99%",
-    "현재가": "64,200원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-039490-2027-02-04",
@@ -2979,17 +2184,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C"
     }
-   ],
-   "metrics": {
-    "PER": "4.25배",
-    "EPS": "59,094원",
-    "추정PER": "4.16배",
-    "추정EPS": "60,266원",
-    "PBR": "0.80배",
-    "BPS": "315,471원",
-    "배당수익률": "4.61%",
-    "현재가": "251,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-128940-2027-02-04",
@@ -3028,17 +2223,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88"
     }
-   ],
-   "metrics": {
-    "PER": "30.24배",
-    "EPS": "14,765원",
-    "추정PER": "16.53배",
-    "추정EPS": "27,005원",
-    "PBR": "4.14배",
-    "BPS": "107,818원",
-    "배당수익률": "0.44%",
-    "현재가": "446,500원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-377300-2027-02-04",
@@ -3077,17 +2262,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%8E%98%EC%9D%B4"
     }
-   ],
-   "metrics": {
-    "PER": "43.27배",
-    "EPS": "765원",
-    "추정PER": "35.86배",
-    "추정EPS": "923원",
-    "PBR": "2.34배",
-    "BPS": "14,127원",
-    "배당수익률": "N/A",
-    "현재가": "33,100원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-011170-2027-02-04",
@@ -3126,17 +2301,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EB%A1%AF%EB%8D%B0%EC%BC%80%EB%AF%B8%EC%B9%BC"
     }
-   ],
-   "metrics": {
-    "PER": "N/A",
-    "EPS": "-31,282원",
-    "추정PER": "-5.78배",
-    "추정EPS": "-9,705원",
-    "PBR": "0.19배",
-    "BPS": "291,281원",
-    "배당수익률": "1.92%",
-    "현재가": "56,100원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-000240-2027-02-04",
@@ -3175,17 +2340,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%EA%B5%AD%EC%95%A4%EC%BB%B4%ED%8D%BC%EB%8B%88"
     }
-   ],
-   "metrics": {
-    "PER": "6.97배",
-    "EPS": "3,291원",
-    "추정PER": "N/A",
-    "추정EPS": "N/A",
-    "PBR": "0.45배",
-    "BPS": "50,833원",
-    "배당수익률": "4.99%",
-    "현재가": "22,950원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-105560-2027-02-05",
@@ -3224,17 +2379,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=KB%EA%B8%88%EC%9C%B5"
     }
-   ],
-   "metrics": {
-    "PER": "8.14배",
-    "EPS": "17,248원",
-    "추정PER": "7.60배",
-    "추정EPS": "18,485원",
-    "PBR": "0.81배",
-    "BPS": "174,382원",
-    "배당수익률": "3.62%",
-    "현재가": "140,400원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-068270-2027-02-05",
@@ -3273,17 +2418,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8"
     }
-   ],
-   "metrics": {
-    "PER": "38.42배",
-    "EPS": "5,557원",
-    "추정PER": "36.78배",
-    "추정EPS": "5,805원",
-    "PBR": "2.81배",
-    "BPS": "76,110원",
-    "배당수익률": "0.34%",
-    "현재가": "213,500원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-055550-2027-02-05",
@@ -3322,17 +2457,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%8B%A0%ED%95%9C%EC%A7%80%EC%A3%BC"
     }
-   ],
-   "metrics": {
-    "PER": "7.22배",
-    "EPS": "11,602원",
-    "추정PER": "6.82배",
-    "추정EPS": "12,289원",
-    "PBR": "0.65배",
-    "BPS": "128,705원",
-    "배당수익률": "3.71%",
-    "현재가": "83,800원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-010130-2027-02-05",
@@ -3371,17 +2496,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EA%B3%A0%EB%A0%A4%EC%95%84%EC%97%B0"
     }
-   ],
-   "metrics": {
-    "PER": "18.39배",
-    "EPS": "53,566원",
-    "추정PER": "19.20배",
-    "추정EPS": "51,290원",
-    "PBR": "1.89배",
-    "BPS": "520,744원",
-    "배당수익률": "3.59%",
-    "현재가": "985,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-033780-2027-02-05",
@@ -3420,17 +2535,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=KT%26G"
     }
-   ],
-   "metrics": {
-    "PER": "15.75배",
-    "EPS": "10,094원",
-    "추정PER": "16.88배",
-    "추정EPS": "9,422원",
-    "PBR": "1.76배",
-    "BPS": "90,540원",
-    "배당수익률": "4.12%",
-    "현재가": "159,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-003550-2027-02-05",
@@ -3469,17 +2574,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=LG"
     }
-   ],
-   "metrics": {
-    "PER": "25.01배",
-    "EPS": "4,158원",
-    "추정PER": "14.34배",
-    "추정EPS": "7,254원",
-    "PBR": "0.55배",
-    "BPS": "189,396원",
-    "배당수익률": "3.00%",
-    "현재가": "104,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-017670-2027-02-05",
@@ -3518,17 +2613,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=SK%ED%85%94%EB%A0%88%EC%BD%A4"
     }
-   ],
-   "metrics": {
-    "PER": "11.78배",
-    "EPS": "6,140원",
-    "추정PER": "11.06배",
-    "추정EPS": "6,537원",
-    "PBR": "1.00배",
-    "BPS": "72,475원",
-    "배당수익률": "N/A",
-    "현재가": "72,300원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-180640-2027-02-05",
@@ -3567,17 +2652,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%EC%A7%84%EC%B9%BC"
     }
-   ],
-   "metrics": {
-    "PER": "35.50배",
-    "EPS": "4,774원",
-    "추정PER": "N/A",
-    "추정EPS": "N/A",
-    "PBR": "3.19배",
-    "BPS": "53,196원",
-    "배당수익률": "0.21%",
-    "현재가": "169,500원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-047810-2027-02-05",
@@ -3616,17 +2691,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EC%9A%B0%EC%A3%BC"
     }
-   ],
-   "metrics": {
-    "PER": "65.34배",
-    "EPS": "1,630원",
-    "추정PER": "51.47배",
-    "추정EPS": "2,069원",
-    "PBR": "5.43배",
-    "BPS": "19,630원",
-    "배당수익률": "0.50%",
-    "현재가": "106,500원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-032640-2027-02-05",
@@ -3665,17 +2730,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=LG%EC%9C%A0%ED%94%8C%EB%9F%AC%EC%8A%A4"
     }
-   ],
-   "metrics": {
-    "PER": "9.36배",
-    "EPS": "1,566원",
-    "추정PER": "8.50배",
-    "추정EPS": "1,724원",
-    "PBR": "0.68배",
-    "BPS": "21,551원",
-    "배당수익률": "4.66%",
-    "현재가": "14,650원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-029780-2027-02-05",
@@ -3714,17 +2769,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%82%BC%EC%84%B1%EC%B9%B4%EB%93%9C"
     }
-   ],
-   "metrics": {
-    "PER": "8.46배",
-    "EPS": "5,169원",
-    "추정PER": "8.83배",
-    "추정EPS": "4,954원",
-    "PBR": "0.51배",
-    "BPS": "84,968원",
-    "배당수익률": "6.42%",
-    "현재가": "43,750원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-009830-2027-02-05",
@@ -3763,17 +2808,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%ED%99%94%EC%86%94%EB%A3%A8%EC%85%98"
     }
-   ],
-   "metrics": {
-    "PER": "N/A",
-    "EPS": "-507원",
-    "추정PER": "22.21배",
-    "추정EPS": "1,002원",
-    "PBR": "0.50배",
-    "BPS": "44,756원",
-    "배당수익률": "N/A",
-    "현재가": "22,250원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-271560-2027-02-05",
@@ -3812,17 +2847,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%98%A4%EB%A6%AC%EC%98%A8"
     }
-   ],
-   "metrics": {
-    "PER": "12.21배",
-    "EPS": "9,399원",
-    "추정PER": "10.61배",
-    "추정EPS": "10,825원",
-    "PBR": "1.20배",
-    "BPS": "95,908원",
-    "배당수익률": "4.58%",
-    "현재가": "114,800원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-175330-2027-02-05",
@@ -3861,17 +2886,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=JB%EA%B8%88%EC%9C%B5%EC%A7%80%EC%A3%BC"
     }
-   ],
-   "metrics": {
-    "PER": "6.09배",
-    "EPS": "3,857원",
-    "추정PER": "5.97배",
-    "추정EPS": "3,936원",
-    "PBR": "0.71배",
-    "BPS": "33,155원",
-    "배당수익률": "6.75%",
-    "현재가": "23,500원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-062040-2027-02-05",
@@ -3910,17 +2925,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%82%B0%EC%9D%BC%EC%A0%84%EA%B8%B0"
     }
-   ],
-   "metrics": {
-    "PER": "22.56배",
-    "EPS": "6,038원",
-    "추정PER": "20.59배",
-    "추정EPS": "6,615원",
-    "PBR": "5.95배",
-    "BPS": "22,902원",
-    "배당수익률": "0.88%",
-    "현재가": "136,200원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-001440-2027-02-05",
@@ -3959,17 +2964,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EB%8C%80%ED%95%9C%EC%A0%84%EC%84%A0"
     }
-   ],
-   "metrics": {
-    "PER": "N/A",
-    "EPS": "-115원",
-    "추정PER": "392.31배",
-    "추정EPS": "52원",
-    "PBR": "2.04배",
-    "BPS": "9,989원",
-    "배당수익률": "N/A",
-    "현재가": "20,400원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-008930-2027-02-05",
@@ -4008,17 +3003,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%EB%AF%B8%EC%82%AC%EC%9D%B4%EC%96%B8%EC%8A%A4"
     }
-   ],
-   "metrics": {
-    "PER": "29.87배",
-    "EPS": "1,962원",
-    "추정PER": "N/A",
-    "추정EPS": "N/A",
-    "PBR": "3.75배",
-    "BPS": "15,626원",
-    "배당수익률": "0.51%",
-    "현재가": "58,600원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-002380-2027-02-05",
@@ -4057,17 +3042,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=KCC"
     }
-   ],
-   "metrics": {
-    "PER": "2.38배",
-    "EPS": "189,358원",
-    "추정PER": "2.93배",
-    "추정EPS": "153,702원",
-    "PBR": "0.37배",
-    "BPS": "1,222,456원",
-    "배당수익률": "3.29%",
-    "현재가": "450,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-011790-2027-02-05",
@@ -4106,17 +3081,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=SKC"
     }
-   ],
-   "metrics": {
-    "PER": "N/A",
-    "EPS": "-20,015원",
-    "추정PER": "-8.72배",
-    "추정EPS": "-7,591원",
-    "PBR": "2.05배",
-    "BPS": "32,319원",
-    "배당수익률": "N/A",
-    "현재가": "66,200원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-000990-2027-02-05",
@@ -4155,17 +3120,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=DB%ED%95%98%EC%9D%B4%ED%85%8D"
     }
-   ],
-   "metrics": {
-    "PER": "11.49배",
-    "EPS": "6,511원",
-    "추정PER": "N/A",
-    "추정EPS": "N/A",
-    "PBR": "1.30배",
-    "BPS": "57,528원",
-    "배당수익률": "1.03%",
-    "현재가": "74,800원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-006360-2027-02-05",
@@ -4204,17 +3159,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=GS%EA%B1%B4%EC%84%A4"
     }
-   ],
-   "metrics": {
-    "PER": "19.40배",
-    "EPS": "1,588원",
-    "추정PER": "17.42배",
-    "추정EPS": "1,768원",
-    "PBR": "0.56배",
-    "BPS": "55,284원",
-    "배당수익률": "1.61%",
-    "현재가": "30,800원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-251270-2027-02-05",
@@ -4253,17 +3198,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EB%84%B7%EB%A7%88%EB%B8%94"
     }
-   ],
-   "metrics": {
-    "PER": "6.77배",
-    "EPS": "4,533원",
-    "추정PER": "5.60배",
-    "추정EPS": "5,485원",
-    "PBR": "0.45배",
-    "BPS": "68,007원",
-    "배당수익률": "2.86%",
-    "현재가": "30,700원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-489790-2027-02-05",
@@ -4302,17 +3237,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%ED%99%94%EB%B9%84%EC%A0%84"
     }
-   ],
-   "metrics": {
-    "PER": "12.48배",
-    "EPS": "3,537원",
-    "추정PER": "N/A",
-    "추정EPS": "N/A",
-    "PBR": "2.30배",
-    "BPS": "19,185원",
-    "배당수익률": "N/A",
-    "현재가": "44,150원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-247540-2027-02-05",
@@ -4351,17 +3276,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C%EB%B9%84%EC%97%A0"
     }
-   ],
-   "metrics": {
-    "PER": "862.16배",
-    "EPS": "111원",
-    "추정PER": "-811.02배",
-    "추정EPS": "-118원",
-    "PBR": "5.86배",
-    "BPS": "16,325원",
-    "배당수익률": "0.10%",
-    "현재가": "95,700원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-086520-2027-02-05",
@@ -4400,66 +3315,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C"
     }
-   ],
-   "metrics": {
-    "PER": "N/A",
-    "EPS": "-103원",
-    "추정PER": "N/A",
-    "추정EPS": "N/A",
-    "PBR": "4.41배",
-    "BPS": "16,180원",
-    "배당수익률": "0.21%",
-    "현재가": "71,300원"
-   }
-  },
-  {
-   "id": "kr-earn-est-068760-2027-02-05",
-   "date": "2027-02-05",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "셀트리온제약 실적발표 예상",
-   "ticker": "068760",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=068760"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=068760"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=068760"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8%EC%A0%9C%EC%95%BD"
-    }
-   ],
-   "metrics": {
-    "PER": "36.96배",
-    "EPS": "1,104원",
-    "추정PER": "N/A",
-    "추정EPS": "N/A",
-    "PBR": "3.86배",
-    "BPS": "10,565원",
-    "배당수익률": "0.49%",
-    "현재가": "40,800원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-035420-2027-02-08",
@@ -4498,17 +3354,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=NAVER"
     }
-   ],
-   "metrics": {
-    "PER": "14.25배",
-    "EPS": "10,869원",
-    "추정PER": "13.44배",
-    "추정EPS": "11,527원",
-    "PBR": "0.84배",
-    "BPS": "183,891원",
-    "배당수익률": "1.68%",
-    "현재가": "154,900원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-316140-2027-02-08",
@@ -4547,17 +3393,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%9A%B0%EB%A6%AC%EA%B8%88%EC%9C%B5%EC%A7%80%EC%A3%BC"
     }
-   ],
-   "metrics": {
-    "PER": "7.21배",
-    "EPS": "4,071원",
-    "추정PER": "6.60배",
-    "추정EPS": "4,444원",
-    "PBR": "0.55배",
-    "BPS": "53,398원",
-    "배당수익률": "4.84%",
-    "현재가": "29,350원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-272210-2027-02-08",
@@ -4596,17 +3432,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C"
     }
-   ],
-   "metrics": {
-    "PER": "184.10배",
-    "EPS": "390원",
-    "추정PER": "124.44배",
-    "추정EPS": "577원",
-    "PBR": "3.28배",
-    "BPS": "21,923원",
-    "배당수익률": "0.70%",
-    "현재가": "71,800원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-267250-2027-02-08",
@@ -4645,17 +3471,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=HD%ED%98%84%EB%8C%80"
     }
-   ],
-   "metrics": {
-    "PER": "3.72배",
-    "EPS": "39,452원",
-    "추정PER": "3.58배",
-    "추정EPS": "41,090원",
-    "PBR": "0.83배",
-    "BPS": "177,813원",
-    "배당수익률": "3.52%",
-    "현재가": "146,900원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-090430-2027-02-08",
@@ -4694,17 +3510,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%95%84%EB%AA%A8%EB%A0%88%ED%8D%BC%EC%8B%9C%ED%94%BD"
     }
-   ],
-   "metrics": {
-    "PER": "34.00배",
-    "EPS": "4,000원",
-    "추정PER": "27.20배",
-    "추정EPS": "5,000원",
-    "PBR": "1.68배",
-    "BPS": "80,883원",
-    "배당수익률": "0.93%",
-    "현재가": "136,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-326030-2027-02-08",
@@ -4743,17 +3549,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=SK%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8C%9C"
     }
-   ],
-   "metrics": {
-    "PER": "18.12배",
-    "EPS": "4,867원",
-    "추정PER": "22.67배",
-    "추정EPS": "3,891원",
-    "PBR": "6.61배",
-    "BPS": "13,349원",
-    "배당수익률": "N/A",
-    "현재가": "88,200원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-021240-2027-02-08",
@@ -4792,17 +3588,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%BD%94%EC%9B%A8%EC%9D%B4"
     }
-   ],
-   "metrics": {
-    "PER": "10.97배",
-    "EPS": "8,696원",
-    "추정PER": "10.45배",
-    "추정EPS": "9,130원",
-    "PBR": "1.81배",
-    "BPS": "52,804원",
-    "배당수익률": "4.24%",
-    "현재가": "95,400원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-047040-2027-02-08",
@@ -4841,17 +3627,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EB%8C%80%EC%9A%B0%EA%B1%B4%EC%84%A4"
     }
-   ],
-   "metrics": {
-    "PER": "N/A",
-    "EPS": "-1,040원",
-    "추정PER": "8.53배",
-    "추정EPS": "1,322원",
-    "PBR": "1.23배",
-    "BPS": "9,153원",
-    "배당수익률": "N/A",
-    "현재가": "11,280원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-267270-2027-02-08",
@@ -4890,17 +3666,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=HD%EA%B1%B4%EC%84%A4%EA%B8%B0%EA%B3%84"
     }
-   ],
-   "metrics": {
-    "PER": "9.17배",
-    "EPS": "9,440원",
-    "추정PER": "9.60배",
-    "추정EPS": "9,019원",
-    "PBR": "0.85배",
-    "BPS": "101,645원",
-    "배당수익률": "0.63%",
-    "현재가": "86,600원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-138930-2027-02-08",
@@ -4939,17 +3705,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=BNK%EA%B8%88%EC%9C%B5%EC%A7%80%EC%A3%BC"
     }
-   ],
-   "metrics": {
-    "PER": "6.23배",
-    "EPS": "2,147원",
-    "추정PER": "5.50배",
-    "추정EPS": "2,433원",
-    "PBR": "0.37배",
-    "BPS": "35,834원",
-    "배당수익률": "6.17%",
-    "현재가": "13,380원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-082740-2027-02-08",
@@ -4988,17 +3744,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%ED%99%94%EC%97%94%EC%A7%84"
     }
-   ],
-   "metrics": {
-    "PER": "12.73배",
-    "EPS": "2,399원",
-    "추정PER": "15.59배",
-    "추정EPS": "1,959원",
-    "PBR": "4.10배",
-    "BPS": "7,450원",
-    "배당수익률": "N/A",
-    "현재가": "30,550원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-139130-2027-02-08",
@@ -5037,17 +3783,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=iM%EA%B8%88%EC%9C%B5%EC%A7%80%EC%A3%BC"
     }
-   ],
-   "metrics": {
-    "PER": "5.80배",
-    "EPS": "2,672원",
-    "추정PER": "5.43배",
-    "추정EPS": "2,857원",
-    "PBR": "0.38배",
-    "BPS": "40,488원",
-    "배당수익률": "4.55%",
-    "현재가": "15,510원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-383220-2027-02-08",
@@ -5086,17 +3822,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=F%26F"
     }
-   ],
-   "metrics": {
-    "PER": "4.60배",
-    "EPS": "12,817원",
-    "추정PER": "5.16배",
-    "추정EPS": "11,407원",
-    "PBR": "1.05배",
-    "BPS": "56,217원",
-    "배당수익률": "4.63%",
-    "현재가": "58,900원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-012450-2027-02-09",
@@ -5135,17 +3861,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4"
     }
-   ],
-   "metrics": {
-    "PER": "25.60배",
-    "EPS": "28,364원",
-    "추정PER": "23.52배",
-    "추정EPS": "30,866원",
-    "PBR": "3.35배",
-    "BPS": "216,471원",
-    "배당수익률": "1.00%",
-    "현재가": "726,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-259960-2027-02-09",
@@ -5184,17 +3900,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%81%AC%EB%9E%98%ED%94%84%ED%86%A4"
     }
-   ],
-   "metrics": {
-    "PER": "22.66배",
-    "EPS": "8,617원",
-    "추정PER": "16.95배",
-    "추정EPS": "11,524원",
-    "PBR": "1.23배",
-    "BPS": "158,684원",
-    "배당수익률": "1.17%",
-    "현재가": "195,300원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-000880-2027-02-09",
@@ -5233,17 +3939,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%ED%99%94"
     }
-   ],
-   "metrics": {
-    "PER": "17.32배",
-    "EPS": "5,560원",
-    "추정PER": "8.70배",
-    "추정EPS": "11,071원",
-    "PBR": "0.56배",
-    "BPS": "170,599원",
-    "배당수익률": "1.20%",
-    "현재가": "96,300원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-097950-2027-02-09",
@@ -5282,66 +3978,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=CJ%EC%A0%9C%EC%9D%BC%EC%A0%9C%EB%8B%B9"
     }
-   ],
-   "metrics": {
-    "PER": "N/A",
-    "EPS": "-44,755원",
-    "추정PER": "14.62배",
-    "추정EPS": "12,543원",
-    "PBR": "0.44배",
-    "BPS": "416,609원",
-    "배당수익률": "3.30%",
-    "현재가": "183,400원"
-   }
-  },
-  {
-   "id": "kr-earn-est-237690-2027-02-09",
-   "date": "2027-02-09",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "에스티팜 실적발표 예상",
-   "ticker": "237690",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=237690"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=237690"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=237690"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%97%90%EC%8A%A4%ED%8B%B0%ED%8C%9C"
-    }
-   ],
-   "metrics": {
-    "PER": "28.87배",
-    "EPS": "2,896원",
-    "추정PER": "33.64배",
-    "추정EPS": "2,485원",
-    "PBR": "2.86배",
-    "BPS": "29,278원",
-    "배당수익률": "0.61%",
-    "현재가": "83,600원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-030200-2027-02-10",
@@ -5380,17 +4017,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=KT"
     }
-   ],
-   "metrics": {
-    "PER": "9.64배",
-    "EPS": "4,862원",
-    "추정PER": "8.52배",
-    "추정EPS": "5,502원",
-    "PBR": "0.60배",
-    "BPS": "77,504원",
-    "배당수익률": "5.18%",
-    "현재가": "46,850원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-078930-2027-02-10",
@@ -5429,17 +4056,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=GS"
     }
-   ],
-   "metrics": {
-    "PER": "2.51배",
-    "EPS": "27,669원",
-    "추정PER": "2.62배",
-    "추정EPS": "26,504원",
-    "PBR": "0.39배",
-    "BPS": "175,792원",
-    "배당수익률": "4.26%",
-    "현재가": "69,400원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-036570-2027-02-10",
@@ -5478,17 +4095,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=NC"
     }
-   ],
-   "metrics": {
-    "PER": "13.44배",
-    "EPS": "13,318원",
-    "추정PER": "9.17배",
-    "추정EPS": "19,520원",
-    "PBR": "1.02배",
-    "BPS": "175,632원",
-    "배당수익률": "0.64%",
-    "현재가": "179,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-010060-2027-02-10",
@@ -5527,17 +4134,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=OCI%ED%99%80%EB%94%A9%EC%8A%A4"
     }
-   ],
-   "metrics": {
-    "PER": "61.32배",
-    "EPS": "2,932원",
-    "추정PER": "38.95배",
-    "추정EPS": "4,616원",
-    "PBR": "0.87배",
-    "BPS": "206,076원",
-    "배당수익률": "0.54%",
-    "현재가": "179,800원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-282330-2027-02-10",
@@ -5576,164 +4173,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=BGF%EB%A6%AC%ED%85%8C%EC%9D%BC"
     }
-   ],
-   "metrics": {
-    "PER": "11.20배",
-    "EPS": "12,153원",
-    "추정PER": "10.70배",
-    "추정EPS": "12,718원",
-    "PBR": "1.68배",
-    "BPS": "80,900원",
-    "배당수익률": "3.09%",
-    "현재가": "136,100원"
-   }
-  },
-  {
-   "id": "kr-earn-est-041510-2027-02-10",
-   "date": "2027-02-10",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "에스엠 실적발표 예상",
-   "ticker": "041510",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=041510"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=041510"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=041510"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%97%90%EC%8A%A4%EC%97%A0"
-    }
-   ],
-   "metrics": {
-    "PER": "21.25배",
-    "EPS": "4,291원",
-    "추정PER": "22.11배",
-    "추정EPS": "4,125원",
-    "PBR": "2.03배",
-    "BPS": "44,861원",
-    "배당수익률": "1.86%",
-    "현재가": "91,200원"
-   }
-  },
-  {
-   "id": "kr-earn-est-214370-2027-02-10",
-   "date": "2027-02-10",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "케어젠 실적발표 예상",
-   "ticker": "214370",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=214370"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=214370"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=214370"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%BC%80%EC%96%B4%EC%A0%A0"
-    }
-   ],
-   "metrics": {
-    "PER": "112.45배",
-    "EPS": "249원",
-    "추정PER": "N/A",
-    "추정EPS": "N/A",
-    "PBR": "6.53배",
-    "BPS": "4,289원",
-    "배당수익률": "1.39%",
-    "현재가": "28,000원"
-   }
-  },
-  {
-   "id": "kr-earn-est-195940-2027-02-10",
-   "date": "2027-02-10",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "HK이노엔 실적발표 예상",
-   "ticker": "195940",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=195940"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=195940"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=195940"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=HK%EC%9D%B4%EB%85%B8%EC%97%94"
-    }
-   ],
-   "metrics": {
-    "PER": "13.79배",
-    "EPS": "3,067원",
-    "추정PER": "14.03배",
-    "추정EPS": "3,015원",
-    "PBR": "0.87배",
-    "BPS": "48,345원",
-    "배당수익률": "0.98%",
-    "현재가": "42,300원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-138040-2027-02-11",
@@ -5772,17 +4212,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EB%A9%94%EB%A6%AC%EC%B8%A0%EA%B8%88%EC%9C%B5%EC%A7%80%EC%A3%BC"
     }
-   ],
-   "metrics": {
-    "PER": "9.90배",
-    "EPS": "13,027원",
-    "추정PER": "9.55배",
-    "추정EPS": "13,503원",
-    "PBR": "1.83배",
-    "BPS": "70,329원",
-    "배당수익률": "N/A",
-    "현재가": "129,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-006260-2027-02-11",
@@ -5821,17 +4251,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=LS"
     }
-   ],
-   "metrics": {
-    "PER": "12.64배",
-    "EPS": "17,448원",
-    "추정PER": "10.09배",
-    "추정EPS": "21,856원",
-    "PBR": "1.09배",
-    "BPS": "202,040원",
-    "배당수익률": "1.10%",
-    "현재가": "220,500원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-028670-2027-02-11",
@@ -5870,17 +4290,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%8C%AC%EC%98%A4%EC%85%98"
     }
-   ],
-   "metrics": {
-    "PER": "5.98배",
-    "EPS": "870원",
-    "추정PER": "5.19배",
-    "추정EPS": "1,002원",
-    "PBR": "0.48배",
-    "BPS": "10,826원",
-    "배당수익률": "2.90%",
-    "현재가": "5,200원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-181710-2027-02-11",
@@ -5919,17 +4329,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=NHN"
     }
-   ],
-   "metrics": {
-    "PER": "26.42배",
-    "EPS": "2,665원",
-    "추정PER": "21.50배",
-    "추정EPS": "3,275원",
-    "PBR": "1.45배",
-    "BPS": "48,605원",
-    "배당수익률": "0.71%",
-    "현재가": "70,400원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-053800-2027-02-11",
@@ -5968,213 +4368,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%95%88%EB%9E%A9"
     }
-   ],
-   "metrics": {
-    "PER": "87.37배",
-    "EPS": "4,023원",
-    "추정PER": "N/A",
-    "추정EPS": "N/A",
-    "PBR": "8.27배",
-    "BPS": "42,495원",
-    "배당수익률": "0.42%",
-    "현재가": "351,500원"
-   }
-  },
-  {
-   "id": "kr-earn-est-145020-2027-02-11",
-   "date": "2027-02-11",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "휴젤 실적발표 예상",
-   "ticker": "145020",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=145020"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=145020"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=145020"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%9C%B4%EC%A0%A4"
-    }
-   ],
-   "metrics": {
-    "PER": "19.84배",
-    "EPS": "10,083원",
-    "추정PER": "19.31배",
-    "추정EPS": "10,356원",
-    "PBR": "2.05배",
-    "BPS": "97,387원",
-    "배당수익률": "N/A",
-    "현재가": "200,000원"
-   }
-  },
-  {
-   "id": "kr-earn-est-263750-2027-02-11",
-   "date": "2027-02-11",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "펄어비스 실적발표 예상",
-   "ticker": "263750",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=263750"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=263750"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=263750"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%8E%84%EC%96%B4%EB%B9%84%EC%8A%A4"
-    }
-   ],
-   "metrics": {
-    "PER": "7.26배",
-    "EPS": "3,966원",
-    "추정PER": "6.23배",
-    "추정EPS": "4,622원",
-    "PBR": "1.74배",
-    "BPS": "16,522원",
-    "배당수익률": "N/A",
-    "현재가": "28,800원"
-   }
-  },
-  {
-   "id": "kr-earn-est-036540-2027-02-11",
-   "date": "2027-02-11",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "SFA반도체 실적발표 예상",
-   "ticker": "036540",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=036540"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=036540"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=036540"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=SFA%EB%B0%98%EB%8F%84%EC%B2%B4"
-    }
-   ],
-   "metrics": {
-    "PER": "N/A",
-    "EPS": "-90원",
-    "추정PER": "-340.77배",
-    "추정EPS": "-26원",
-    "PBR": "3.22배",
-    "BPS": "2,755원",
-    "배당수익률": "N/A",
-    "현재가": "8,860원"
-   }
-  },
-  {
-   "id": "kr-earn-est-293490-2027-02-11",
-   "date": "2027-02-11",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "카카오게임즈 실적발표 예상",
-   "ticker": "293490",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=293490"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=293490"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=293490"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%B9%B4%EC%B9%B4%EC%98%A4%EA%B2%8C%EC%9E%84%EC%A6%88"
-    }
-   ],
-   "metrics": {
-    "PER": "N/A",
-    "EPS": "-1,972원",
-    "추정PER": "-9.24배",
-    "추정EPS": "-1,284원",
-    "PBR": "0.96배",
-    "BPS": "12,396원",
-    "배당수익률": "N/A",
-    "현재가": "11,870원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-000810-2027-02-12",
@@ -6213,17 +4407,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%82%BC%EC%84%B1%ED%99%94%EC%9E%AC"
     }
-   ],
-   "metrics": {
-    "PER": "13.43배",
-    "EPS": "43,414원",
-    "추정PER": "11.33배",
-    "추정EPS": "51,470원",
-    "PBR": "0.78배",
-    "BPS": "749,811원",
-    "배당수익률": "3.32%",
-    "현재가": "583,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-035720-2027-02-12",
@@ -6262,17 +4446,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%B9%B4%EC%B9%B4%EC%98%A4"
     }
-   ],
-   "metrics": {
-    "PER": "35.29배",
-    "EPS": "860원",
-    "추정PER": "26.14배",
-    "추정EPS": "1,161원",
-    "PBR": "1.14배",
-    "BPS": "26,712원",
-    "배당수익률": "0.25%",
-    "현재가": "30,350원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-352820-2027-02-12",
@@ -6311,17 +4485,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%98%EC%9D%B4%EB%B8%8C"
     }
-   ],
-   "metrics": {
-    "PER": "N/A",
-    "EPS": "-7,655원",
-    "추정PER": "172.89배",
-    "추정EPS": "1,018원",
-    "PBR": "2.31배",
-    "BPS": "76,033원",
-    "배당수익률": "0.29%",
-    "현재가": "176,000원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-079550-2027-02-15",
@@ -6360,115 +4524,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=LIG%EB%94%94%ED%8E%9C%EC%8A%A4%EC%95%A4%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4"
     }
-   ],
-   "metrics": {
-    "PER": "42.32배",
-    "EPS": "10,114원",
-    "추정PER": "35.06배",
-    "추정EPS": "12,208원",
-    "PBR": "5.94배",
-    "BPS": "72,073원",
-    "배당수익률": "0.71%",
-    "현재가": "428,000원"
-   }
-  },
-  {
-   "id": "kr-earn-est-214150-2027-02-15",
-   "date": "2027-02-15",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "클래시스 실적발표 예상",
-   "ticker": "214150",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=214150"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=214150"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=214150"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%81%B4%EB%9E%98%EC%8B%9C%EC%8A%A4"
-    }
-   ],
-   "metrics": {
-    "PER": "14.94배",
-    "EPS": "1,697원",
-    "추정PER": "17.07배",
-    "추정EPS": "1,485원",
-    "PBR": "2.99배",
-    "BPS": "8,484원",
-    "배당수익률": "3.88%",
-    "현재가": "25,350원"
-   }
-  },
-  {
-   "id": "kr-earn-est-084370-2027-02-18",
-   "date": "2027-02-18",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "유진테크 실적발표 예상",
-   "ticker": "084370",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=084370"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=084370"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=084370"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%9C%A0%EC%A7%84%ED%85%8C%ED%81%AC"
-    }
-   ],
-   "metrics": {
-    "PER": "14.66배",
-    "EPS": "4,986원",
-    "추정PER": "N/A",
-    "추정EPS": "N/A",
-    "PBR": "2.99배",
-    "BPS": "24,446원",
-    "배당수익률": "0.29%",
-    "현재가": "73,100원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-005830-2027-02-22",
@@ -6507,17 +4563,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=DB%EC%86%90%ED%95%B4%EB%B3%B4%ED%97%98"
     }
-   ],
-   "metrics": {
-    "PER": "5.98배",
-    "EPS": "28,577원",
-    "추정PER": "6.08배",
-    "추정EPS": "28,120원",
-    "PBR": "0.78배",
-    "BPS": "219,069원",
-    "배당수익률": "4.53%",
-    "현재가": "170,900원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-001450-2027-02-22",
@@ -6556,17 +4602,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%98%84%EB%8C%80%ED%95%B4%EC%83%81"
     }
-   ],
-   "metrics": {
-    "PER": "5.22배",
-    "EPS": "8,593원",
-    "추정PER": "3.78배",
-    "추정EPS": "11,855원",
-    "PBR": "0.56배",
-    "BPS": "79,736원",
-    "배당수익률": "N/A",
-    "현재가": "44,850원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-088350-2027-02-22",
@@ -6605,66 +4641,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%ED%99%94%EC%83%9D%EB%AA%85"
     }
-   ],
-   "metrics": {
-    "PER": "4.92배",
-    "EPS": "796원",
-    "추정PER": "4.41배",
-    "추정EPS": "889원",
-    "PBR": "0.19배",
-    "BPS": "20,342원",
-    "배당수익률": "N/A",
-    "현재가": "3,920원"
-   }
-  },
-  {
-   "id": "kr-earn-est-241710-2027-02-22",
-   "date": "2027-02-22",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "코스메카코리아 실적발표 예상",
-   "ticker": "241710",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=241710"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=241710"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=241710"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%BD%94%EC%8A%A4%EB%A9%94%EC%B9%B4%EC%BD%94%EB%A6%AC%EC%95%84"
-    }
-   ],
-   "metrics": {
-    "PER": "20.91배",
-    "EPS": "5,432원",
-    "추정PER": "17.77배",
-    "추정EPS": "6,393원",
-    "PBR": "4.42배",
-    "BPS": "25,720원",
-    "배당수익률": "0.33%",
-    "현재가": "113,600원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-161890-2027-02-25",
@@ -6703,17 +4680,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%EA%B5%AD%EC%BD%9C%EB%A7%88"
     }
-   ],
-   "metrics": {
-    "PER": "16.02배",
-    "EPS": "8,203원",
-    "추정PER": "16.25배",
-    "추정EPS": "8,085원",
-    "PBR": "2.98배",
-    "BPS": "44,105원",
-    "배당수익률": "0.66%",
-    "현재가": "131,400원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-031210-2027-02-25",
@@ -6752,115 +4719,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%84%9C%EC%9A%B8%EB%B3%B4%EC%A6%9D%EB%B3%B4%ED%97%98"
     }
-   ],
-   "metrics": {
-    "PER": "9.13배",
-    "EPS": "4,070원",
-    "추정PER": "N/A",
-    "추정EPS": "N/A",
-    "PBR": "0.53배",
-    "BPS": "70,683원",
-    "배당수익률": "10.48%",
-    "현재가": "37,150원"
-   }
-  },
-  {
-   "id": "kr-earn-est-240810-2027-02-25",
-   "date": "2027-02-25",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "원익IPS 실적발표 예상",
-   "ticker": "240810",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=240810"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=240810"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=240810"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%9B%90%EC%9D%B5IPS"
-    }
-   ],
-   "metrics": {
-    "PER": "23.69배",
-    "EPS": "3,018원",
-    "추정PER": "19.25배",
-    "추정EPS": "3,714원",
-    "PBR": "3.22배",
-    "BPS": "22,234원",
-    "배당수익률": "0.26%",
-    "현재가": "71,500원"
-   }
-  },
-  {
-   "id": "kr-earn-est-096530-2027-02-25",
-   "date": "2027-02-25",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "씨젠 실적발표 예상",
-   "ticker": "096530",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=096530"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=096530"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=096530"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%94%A8%EC%A0%A0"
-    }
-   ],
-   "metrics": {
-    "PER": "23.58배",
-    "EPS": "1,128원",
-    "추정PER": "23.71배",
-    "추정EPS": "1,122원",
-    "PBR": "1.23배",
-    "BPS": "21,667원",
-    "배당수익률": "4.92%",
-    "현재가": "26,600원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-015760-2027-02-26",
@@ -6899,164 +4758,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%ED%95%9C%EA%B5%AD%EC%A0%84%EB%A0%A5"
     }
-   ],
-   "metrics": {
-    "PER": "3.43배",
-    "EPS": "7,666원",
-    "추정PER": "5.94배",
-    "추정EPS": "4,425원",
-    "PBR": "0.33배",
-    "BPS": "78,770원",
-    "배당수익률": "5.68%",
-    "현재가": "26,300원"
-   }
-  },
-  {
-   "id": "kr-earn-est-257720-2027-02-26",
-   "date": "2027-02-26",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "실리콘투 실적발표 예상",
-   "ticker": "257720",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=257720"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=257720"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=257720"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%8B%A4%EB%A6%AC%EC%BD%98%ED%88%AC"
-    }
-   ],
-   "metrics": {
-    "PER": "10.85배",
-    "EPS": "2,600원",
-    "추정PER": "9.46배",
-    "추정EPS": "2,980원",
-    "PBR": "2.83배",
-    "BPS": "9,948원",
-    "배당수익률": "1.06%",
-    "현재가": "28,200원"
-   }
-  },
-  {
-   "id": "kr-earn-est-005290-2027-02-26",
-   "date": "2027-02-26",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "동진쎄미켐 실적발표 예상",
-   "ticker": "005290",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=005290"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=005290"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=005290"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EB%8F%99%EC%A7%84%EC%8E%84%EB%AF%B8%EC%BC%90"
-    }
-   ],
-   "metrics": {
-    "PER": "5.75배",
-    "EPS": "5,851원",
-    "추정PER": "N/A",
-    "추정EPS": "N/A",
-    "PBR": "1.40배",
-    "BPS": "24,083원",
-    "배당수익률": "1.83%",
-    "현재가": "33,650원"
-   }
-  },
-  {
-   "id": "kr-earn-est-058610-2027-03-04",
-   "date": "2027-03-04",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "에스피지 실적발표 예상",
-   "ticker": "058610",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=058610"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=058610"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=058610"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%97%90%EC%8A%A4%ED%94%BC%EC%A7%80"
-    }
-   ],
-   "metrics": {
-    "PER": "418.25배",
-    "EPS": "252원",
-    "추정PER": "185.89배",
-    "추정EPS": "567원",
-    "PBR": "9.15배",
-    "BPS": "11,521원",
-    "배당수익률": "0.24%",
-    "현재가": "105,400원"
-   }
+   ]
   },
   {
    "id": "kr-earn-est-007340-2027-03-09",
@@ -7095,66 +4797,7 @@
      "label": "DART 공시 검색",
      "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=DN%EC%98%A4%ED%86%A0%EB%AA%A8%ED%8B%B0%EB%B8%8C"
     }
-   ],
-   "metrics": {
-    "PER": "7.44배",
-    "EPS": "6,550원",
-    "추정PER": "N/A",
-    "추정EPS": "N/A",
-    "PBR": "1.11배",
-    "BPS": "43,843원",
-    "배당수익률": "2.07%",
-    "현재가": "48,750원"
-   }
-  },
-  {
-   "id": "kr-earn-est-178320-2027-03-15",
-   "date": "2027-03-15",
-   "market": "KR",
-   "cat": "earnings",
-   "title": "서진시스템 실적발표 예상",
-   "ticker": "178320",
-   "session": "unknown",
-   "imp": 2,
-   "status": "estimated",
-   "index": [
-    "코스닥 시총상위"
-   ],
-   "desc": "국내는 실적발표일을 사전 공표하는 제도가 없어, 과거 2년간 잠정실적 공시일을 기준으로 추정한 일정입니다. 발표 시각(장전·장마감 후)도 사전 확인이 불가하며 국내 잠정실적은 통상 장중~장 마감 후에 공시됩니다. 고객 안내 전 기업 IR 확인이 필요합니다.",
-   "checklist": [
-    "기업 IR 또는 유선으로 실제 발표일 확인",
-    "컨센서스와 직전 분기 수치 비교표 준비",
-    "동일 업종 선행 발표 기업의 결과·가이던스 확인"
-   ],
-   "source": "과거 잠정실적 공시일 기반 추정 (잠정)",
-   "links": [
-    {
-     "label": "네이버 금융",
-     "url": "https://finance.naver.com/item/main.naver?code=178320"
-    },
-    {
-     "label": "종목 공시·뉴스",
-     "url": "https://finance.naver.com/item/news_notice.naver?code=178320"
-    },
-    {
-     "label": "컨센서스·기업분석",
-     "url": "https://finance.naver.com/item/coinfo.naver?code=178320"
-    },
-    {
-     "label": "DART 공시 검색",
-     "url": "https://dart.fss.or.kr/dsab007/main.do?textCrpNm=%EC%84%9C%EC%A7%84%EC%8B%9C%EC%8A%A4%ED%85%9C"
-    }
-   ],
-   "metrics": {
-    "PER": "N/A",
-    "EPS": "-3,967원",
-    "추정PER": "-11.61배",
-    "추정EPS": "-2,417원",
-    "PBR": "2.15배",
-    "BPS": "13,067원",
-    "배당수익률": "N/A",
-    "현재가": "28,050원"
-   }
+   ]
   }
  ]
 }
