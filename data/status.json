@@ -1,6 +1,6 @@
 {
  "version": "v6",
- "started_at": "2026-12-25T02:45:45",
+ "started_at": "2026-12-25T16:00:07",
  "steps": {
   "universe.csv": {
    "source": "main",
@@ -40,9 +40,6 @@
   "kr_universe.total": {
    "tickers": 220
   },
-  "corp_codes": {
-   "listed": 3948
-  },
   "corp.filings": {
    "count": 1744
   },
@@ -61,19 +58,17 @@
   "kr_earnings.confirmed": {
    "count": 0
   },
-  "kr_earnings.partial": {
-   "fetched": 146
-  },
   "kr_earnings.estimated": {
-   "count": 116,
-   "newly_fetched": 146,
-   "companies_with_history": 256
+   "count": 145,
+   "newly_fetched": 74,
+   "companies_with_history": 257
   },
   "kr_quotes": {
-   "tickers": 0
+   "tickers": 145
   }
  },
  "errors": [
+  "universe.ndx.wikitext: JSONDecodeError Expecting value: line 1 column 1 (char 0)",
   "us_marketcaps: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=40)",
   "nasdaq.2026-12-25: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)",
   "nasdaq.2026-12-28: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)",
@@ -177,12 +172,12 @@
    "기아"
   ]
  },
- "finished_at": "2026-12-25T03:21:45",
- "elapsed_sec": 2160,
+ "finished_at": "2026-12-25T16:29:04",
+ "elapsed_sec": 1736,
  "counts": {
-  "earnings": 116,
+  "earnings": 145,
   "us": 0,
-  "kr": 116,
+  "kr": 145,
   "corp": 32
  }
 }
