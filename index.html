@@ -70,6 +70,8 @@ h1 .h-tail{color:var(--ink)}
 .seg button{background:#fff;border:0;padding:8px 14px;font-size:13px;font-family:inherit;color:var(--muted);cursor:pointer}
 .seg button+button{border-left:1px solid var(--hair-soft)}
 .seg button.on{background:var(--blue);color:#fff;font-weight:500}
+/* 국기: Windows는 국기 이모지를 글자로 보여 주므로 허브 공용 SVG(/icons/flags) 사용 */
+.seg .flag{height:1em;width:auto;vertical-align:-.12em;margin-right:6px;border:1px solid #D0D5DD;border-radius:2px;box-sizing:content-box}
 .chips{display:flex;gap:6px;flex-wrap:wrap}
 .chip{border:1px solid var(--hair);background:#fff;border-radius:2px;padding:6px 11px;font-size:12.5px;font-family:inherit;color:var(--body);cursor:pointer;display:inline-flex;align-items:center;gap:6px}
 .chip .dot{width:8px;height:8px;border-radius:1px;display:inline-block}
@@ -301,8 +303,8 @@ footer b{color:var(--body)}
   </div>
   <div class="seg" id="m-seg">
     <button data-m="all" class="on" data-i18n="m0">전체</button>
-    <button data-m="KR" data-i18n="m1">한국</button>
-    <button data-m="US" data-i18n="m2">미국</button>
+    <button data-m="KR"><img class="flag" src="/icons/flags/kr.svg" alt=""><span data-i18n="m1">한국</span></button>
+    <button data-m="US"><img class="flag" src="/icons/flags/us.svg" alt=""><span data-i18n="m2">미국</span></button>
   </div>
   <div class="chips" id="cats"></div>
   <div class="spacer"></div>
