@@ -1594,61 +1594,61 @@
  "ZTS": [
   "SP500"
  ],
- "PDD": [
-  "NDX"
- ],
  "MSTR": [
-  "NDX"
- ],
- "SPY": [
-  "NDX"
- ],
- "FER": [
-  "NDX"
- ],
- "ANT": [
-  "NDX"
- ],
- "CCEP": [
-  "NDX"
- ],
- "DIA": [
-  "NDX"
- ],
- "MELI": [
-  "NDX"
- ],
- "SPCX": [
-  "NDX"
- ],
- "ASML": [
-  "NDX"
- ],
- "QQQ": [
-  "NDX"
- ],
- "NBIS": [
-  "NDX"
- ],
- "MDLN": [
-  "NDX"
- ],
- "SMH": [
-  "NDX"
- ],
- "ARM": [
   "NDX"
  ],
  "ALAB": [
   "NDX"
  ],
- "TRI": [
+ "SPY": [
+  "NDX"
+ ],
+ "DIA": [
   "NDX"
  ],
  "RKLB": [
   "NDX"
  ],
+ "SPCX": [
+  "NDX"
+ ],
+ "SMH": [
+  "NDX"
+ ],
+ "ASML": [
+  "NDX"
+ ],
+ "ANT": [
+  "NDX"
+ ],
+ "MELI": [
+  "NDX"
+ ],
+ "NBIS": [
+  "NDX"
+ ],
+ "QQQ": [
+  "NDX"
+ ],
  "SHOP": [
+  "NDX"
+ ],
+ "FER": [
+  "NDX"
+ ],
+ "TRI": [
+  "NDX"
+ ],
+ "CCEP": [
+  "NDX"
+ ],
+ "MDLN": [
+  "NDX"
+ ],
+ "PDD": [
+  "NDX"
+ ],
+ "ARM": [
   "NDX"
  ]
 }
