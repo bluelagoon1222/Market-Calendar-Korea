@@ -1,6 +1,6 @@
 {
  "version": "v6",
- "started_at": "2026-12-30T16:36:58",
+ "started_at": "2026-12-31T03:04:10",
  "steps": {
   "universe.csv": {
    "source": "main",
@@ -40,16 +40,19 @@
   "kr_universe.total": {
    "tickers": 220
   },
+  "corp_codes": {
+   "listed": 3948
+  },
   "corp.filings": {
-   "count": 1635
+   "count": 1646
   },
   "corp.targets": {
    "count": 42,
-   "skipped_outside_universe": 681,
+   "skipped_outside_universe": 682,
    "universe": 220
   },
   "corp.events": {
-   "count": 32,
+   "count": 30,
    "from_targets": 42
   },
   "kr_earnings.notice_filings": {
@@ -58,19 +61,21 @@
   "kr_earnings.confirmed": {
    "count": 0
   },
+  "kr_earnings.partial": {
+   "fetched": 36
+  },
   "kr_earnings.estimated": {
-   "count": 145,
-   "newly_fetched": 188,
+   "count": 31,
+   "newly_fetched": 36,
    "companies_with_history": 259
   },
   "kr_quotes": {
-   "tickers": 27
+   "tickers": 0
   }
  },
  "errors": [
   "universe.ndx.wikitext: JSONDecodeError Expecting value: line 1 column 1 (char 0)",
   "us_marketcaps: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=40)",
-  "nasdaq.2026-12-30: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)",
   "nasdaq.2026-12-31: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)",
   "nasdaq.2027-01-01: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)",
   "nasdaq.2027-01-04: ReadTimeout HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)",
@@ -174,12 +179,12 @@
    "기아"
   ]
  },
- "finished_at": "2026-12-30T17:12:58",
- "elapsed_sec": 2160,
+ "finished_at": "2026-12-31T03:40:13",
+ "elapsed_sec": 2163,
  "counts": {
-  "earnings": 145,
+  "earnings": 31,
   "us": 0,
-  "kr": 145,
-  "corp": 32
+  "kr": 31,
+  "corp": 30
  }
 }
