@@ -1,6 +1,6 @@
 {
  "version": "v6",
- "started_at": "2026-12-31T03:04:10",
+ "started_at": "2026-12-31T16:48:15",
  "steps": {
   "universe.csv": {
    "source": "main",
@@ -40,15 +40,12 @@
   "kr_universe.total": {
    "tickers": 220
   },
-  "corp_codes": {
-   "listed": 3948
-  },
   "corp.filings": {
-   "count": 1646
+   "count": 1677
   },
   "corp.targets": {
    "count": 42,
-   "skipped_outside_universe": 682,
+   "skipped_outside_universe": 688,
    "universe": 220
   },
   "corp.events": {
@@ -62,11 +59,11 @@
    "count": 0
   },
   "kr_earnings.partial": {
-   "fetched": 36
+   "fetched": 71
   },
   "kr_earnings.estimated": {
-   "count": 31,
-   "newly_fetched": 36,
+   "count": 87,
+   "newly_fetched": 71,
    "companies_with_history": 259
   },
   "kr_quotes": {
@@ -179,12 +176,12 @@
    "기아"
   ]
  },
- "finished_at": "2026-12-31T03:40:13",
- "elapsed_sec": 2163,
+ "finished_at": "2026-12-31T17:24:16",
+ "elapsed_sec": 2161,
  "counts": {
-  "earnings": 31,
+  "earnings": 87,
   "us": 0,
-  "kr": 31,
+  "kr": 87,
   "corp": 30
  }
 }
