@@ -1,6 +1,6 @@
 {
  "version": "v6",
- "started_at": "2027-01-01T03:14:18",
+ "started_at": "2027-01-01T16:56:22",
  "steps": {
   "universe.csv": {
    "source": "main",
@@ -40,9 +40,6 @@
   "kr_universe.total": {
    "tickers": 220
   },
-  "corp_codes": {
-   "listed": 3948
-  },
   "corp.filings": {
    "count": 1677
   },
@@ -61,16 +58,13 @@
   "kr_earnings.confirmed": {
    "count": 0
   },
-  "kr_earnings.partial": {
-   "fetched": 171
-  },
   "kr_earnings.estimated": {
-   "count": 124,
-   "newly_fetched": 171,
+   "count": 145,
+   "newly_fetched": 49,
    "companies_with_history": 259
   },
   "kr_quotes": {
-   "tickers": 0
+   "tickers": 145
   }
  },
  "errors": [
@@ -178,12 +172,12 @@
    "기아"
   ]
  },
- "finished_at": "2027-01-01T03:50:19",
- "elapsed_sec": 2160,
+ "finished_at": "2027-01-01T17:26:58",
+ "elapsed_sec": 1836,
  "counts": {
-  "earnings": 124,
+  "earnings": 145,
   "us": 0,
-  "kr": 124,
+  "kr": 145,
   "corp": 27
  }
 }
